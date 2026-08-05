@@ -1,0 +1,264 @@
+{
+ "splits": "e_holdout",
+ "n_rows": 300,
+ "n_tasks": 16,
+ "n_repos": 7,
+ "pairs": {
+  "v0.7.6-vs-code": {
+   "task_ci": {
+    "mean": -0.002165865937499998,
+    "lo": -0.006831899218749996,
+    "hi": 0.0016805368750000026,
+    "n_tasks": 16
+   },
+   "repo_ci": {
+    "mean": -0.002165865937499998,
+    "lo": -0.006887137352941173,
+    "hi": 0.0021316462500000017,
+    "n_repos": 7
+   },
+   "loro": {
+    "minus:click": -0.0024,
+    "minus:cobra": -0.00303,
+    "minus:express": -0.00271,
+    "minus:flask": -0.00031,
+    "minus:gin": -0.00291,
+    "minus:requests": -0.00268,
+    "minus:synth": -0.00109
+   },
+   "interactions": {
+    "model:haiku-vs-sonnet": {
+     "diff": -0.0013225859375000026,
+     "lo": -0.013141235937500002,
+     "hi": 0.007433464062499992,
+     "n1": 16,
+     "n2": 16,
+     "sig": false
+    },
+    "model:sonnet-vs-opus": {
+     "diff": 0.013444209375000009,
+     "lo": -0.000549657812499992,
+     "hi": 0.03200214687500002,
+     "n1": 16,
+     "n2": 10,
+     "sig": false
+    },
+    "effort:low-vs-high": null,
+    "outband:large-vs-tiny/small": {
+     "diff": 0.0002384032051282077,
+     "lo": -0.005315881794871792,
+     "hi": 0.006302935128205129,
+     "n1": 3,
+     "n2": 13,
+     "sig": false
+    },
+    "retrieval:lex-vs-sem": {
+     "diff": -0.0013509487499999992,
+     "lo": -0.012489397083333326,
+     "hi": 0.01468550020833333,
+     "n1": 12,
+     "n2": 4,
+     "sig": false
+    },
+    "session:long-vs-short": null
+   }
+  },
+  "f1d7d32-vs-code": {
+   "task_ci": {
+    "mean": 0.0050934084375,
+    "lo": -0.0007014651562500004,
+    "hi": 0.0125902696875,
+    "n_tasks": 16
+   },
+   "repo_ci": {
+    "mean": 0.0050934084375,
+    "lo": -0.0009657446739130435,
+    "hi": 0.016346417954545455,
+    "n_repos": 7
+   },
+   "loro": {
+    "minus:click": 0.00542,
+    "minus:cobra": 0.00229,
+    "minus:express": 0.00753,
+    "minus:flask": 0.00281,
+    "minus:gin": 0.00584,
+    "minus:requests": 0.00578,
+    "minus:synth": 0.00667
+   },
+   "interactions": {
+    "model:haiku-vs-sonnet": {
+     "diff": -0.001868449999999999,
+     "lo": -0.010168264062499998,
+     "hi": 0.005418998437499999,
+     "n1": 16,
+     "n2": 16,
+     "sig": false
+    },
+    "model:sonnet-vs-opus": {
+     "diff": -0.02107540625,
+     "lo": -0.072265225,
+     "hi": 0.015264048437499986,
+     "n1": 16,
+     "n2": 10,
+     "sig": false
+    },
+    "effort:low-vs-high": null,
+    "outband:large-vs-tiny/small": {
+     "diff": -0.0016322975641025594,
+     "lo": -0.012370242820512812,
+     "hi": 0.008181642051282058,
+     "n1": 3,
+     "n2": 13,
+     "sig": false
+    },
+    "retrieval:lex-vs-sem": {
+     "diff": -0.019637962916666665,
+     "lo": -0.0397282875,
+     "hi": 0.00019731958333333677,
+     "n1": 12,
+     "n2": 4,
+     "sig": false
+    },
+    "session:long-vs-short": null
+   }
+  },
+  "v0.27.0-vs-code": {
+   "task_ci": {
+    "mean": 0.02876851234375,
+    "lo": 0.018055020468750002,
+    "hi": 0.0385428125,
+    "n_tasks": 16
+   },
+   "repo_ci": {
+    "mean": 0.02876851234375,
+    "lo": 0.014956699642857143,
+    "hi": 0.03568725761904762,
+    "n_repos": 7
+   },
+   "loro": {
+    "minus:click": 0.02893,
+    "minus:cobra": 0.0291,
+    "minus:express": 0.02716,
+    "minus:flask": 0.03399,
+    "minus:gin": 0.02654,
+    "minus:requests": 0.02758,
+    "minus:synth": 0.02757
+   },
+   "interactions": {
+    "model:haiku-vs-sonnet": {
+     "diff": -0.028355326562499998,
+     "lo": -0.04774374843750001,
+     "hi": -0.011210576562500001,
+     "n1": 16,
+     "n2": 16,
+     "sig": true
+    },
+    "model:sonnet-vs-opus": {
+     "diff": -0.028840020312499992,
+     "lo": -0.09025069062499998,
+     "hi": 0.024519521875000005,
+     "n1": 16,
+     "n2": 10,
+     "sig": false
+    },
+    "effort:low-vs-high": null,
+    "outband:large-vs-tiny/small": {
+     "diff": 0.006027106858974361,
+     "lo": -0.019366942115384617,
+     "hi": 0.030136833076923077,
+     "n1": 3,
+     "n2": 13,
+     "sig": false
+    },
+    "retrieval:lex-vs-sem": {
+     "diff": 0.021920752291666665,
+     "lo": 0.0021114368749999973,
+     "hi": 0.046227605,
+     "n1": 12,
+     "n2": 4,
+     "sig": true
+    },
+    "session:long-vs-short": null
+   }
+  },
+  "f1d7d32-vs-v0.7.6": {
+   "task_ci": {
+    "mean": 0.007259274374999999,
+    "lo": 0.00026677812499999886,
+    "hi": 0.015935126249999997,
+    "n_tasks": 16
+   },
+   "repo_ci": {
+    "mean": 0.007259274374999999,
+    "lo": -0.00019761343749999933,
+    "hi": 0.020022316666666665,
+    "n_repos": 7
+   },
+   "loro": {
+    "minus:click": 0.00782,
+    "minus:cobra": 0.00532,
+    "minus:express": 0.01024,
+    "minus:flask": 0.00312,
+    "minus:gin": 0.00875,
+    "minus:requests": 0.00846,
+    "minus:synth": 0.00776
+   },
+   "interactions": {
+    "model:haiku-vs-sonnet": {
+     "diff": -0.0005458640624999961,
+     "lo": -0.010807499999999998,
+     "hi": 0.013570026562500004,
+     "n1": 16,
+     "n2": 16,
+     "sig": false
+    },
+    "model:sonnet-vs-opus": {
+     "diff": -0.03451961562500001,
+     "lo": -0.08323748593750001,
+     "hi": 0.001843537499999995,
+     "n1": 16,
+     "n2": 10,
+     "sig": false
+    },
+    "effort:low-vs-high": null,
+    "outband:large-vs-tiny/small": {
+     "diff": -0.0018707007692307662,
+     "lo": -0.014959958846153844,
+     "hi": 0.011012114743589749,
+     "n1": 3,
+     "n2": 13,
+     "sig": false
+    },
+    "retrieval:lex-vs-sem": {
+     "diff": -0.018287014166666667,
+     "lo": -0.04483675583333333,
+     "hi": 0.007276445416666664,
+     "n1": 12,
+     "n2": 4,
+     "sig": false
+    },
+    "session:long-vs-short": null
+   }
+  }
+ },
+ "v076_pipe_eligible": {
+  "cost_ci": {
+   "mean": -0.0025768374999999987,
+   "lo": -0.009205873888888884,
+   "hi": 0.0027522636111111123,
+   "n_tasks": 9
+  },
+  "success_rate": 1.0,
+  "n_runs": 41
+ },
+ "v076_pipe_safe": {
+  "cost_ci": {
+   "mean": -0.0016374739285714263,
+   "lo": -0.008322292499999995,
+   "hi": 0.002843065714285715,
+   "n_tasks": 7
+  },
+  "success_rate": 0.853,
+  "n_runs": 34
+ }
+}

@@ -1,0 +1,9 @@
+diff --git a/calc.py b/calc.py
+index 87d900c..faa816a 100644
+--- a/calc.py
++++ b/calc.py
+@@ -1,2 +1,4 @@
+ def average(nums):
++    if len(nums) == 0:
++        return 0
+     return sum(nums) / len(nums)

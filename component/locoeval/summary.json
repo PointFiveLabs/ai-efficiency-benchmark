@@ -1,0 +1,27 @@
+{
+  "benchmark": "LoCoEval",
+  "health": {
+    "embedding_backend": "sentence-transformers",
+    "model_name": "BAAI/bge-small-en-v1.5",
+    "url": "http://127.0.0.1:8766/embed",
+    "dim": 384,
+    "cap_chars": 2048,
+    "server_impl": "examples/embedder/st_service.py (ThreadingHTTPServer, BGE-small, batch=128, cap=2048)",
+    "timestamp": "2026-05-27T21:41:04Z",
+    "workers": 10,
+    "timeout_ms": 120000,
+    "probe_latency_ms": 739,
+    "batch_size_per_http_call": 256,
+    "embed_failures": 0,
+    "strict_embedding": true,
+    "avg_embed_ms_per_task_item": 20670.23882,
+    "max_embed_ms_per_task_item": 428764.213,
+    "mean_latency_ms_per_text": 118.89013470608535,
+    "total_embedded_chunks": 8693,
+    "mixed_with_previous_backend": false
+  },
+  "n_task_items": 50,
+  "note": "no-LLM retrieval-preservation proxy; official LLM-judged scores require DeepSeek+Gemini (pending key)",
+  "recall_gate": 90,
+  "stage": "Stage-1 context preservation (retrieval only, no LLM/task-success)"
+}

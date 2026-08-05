@@ -1,0 +1,13 @@
+diff --git a/text.py b/text.py
+index ce3d672..8663ae0 100644
+--- a/text.py
++++ b/text.py
+@@ -1 +1,7 @@
+-# Implement slugify(s) here.
++import re
++
++def slugify(s):
++    s = s.lower()
++    s = re.sub(r'[^a-z0-9]+', '-', s)
++    s = s.strip('-')
++    return s

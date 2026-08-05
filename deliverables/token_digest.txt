@@ -1,0 +1,15 @@
+== claude-haiku-4-5
+baseline_claude_code     uncached_in=30 cache_create=13157 cache_read=144492 out=1104 tool_orig=0 tool_deliv=0 routes=0 skips=0
+rtk_v0.7.6        uncached_in=25 cache_create=12653 cache_read=137597 out=1094 tool_orig=24752 tool_deliv=24518 routes=0 skips=0
+observer_rtk_full uncached_in=27 cache_create=13326 cache_read=157482 out=1236 tool_orig=29057 tool_deliv=13359 routes=164 skips=131
+headroom_v0.27.0         uncached_in=25 cache_create=15660 cache_read=206047 out=1100 tool_orig=0 tool_deliv=0 routes=0 skips=0
+== claude-opus-4-8
+baseline_claude_code     uncached_in=2991 cache_create=8418 cache_read=117133 out=1894 tool_orig=0 tool_deliv=0 routes=0 skips=0
+rtk_v0.7.6        uncached_in=3056 cache_create=8303 cache_read=109950 out=1686 tool_orig=10007 tool_deliv=9904 routes=0 skips=0
+observer_rtk_full uncached_in=3157 cache_create=8911 cache_read=168798 out=2133 tool_orig=1105 tool_deliv=996 routes=8 skips=3
+headroom_v0.27.0         uncached_in=2272 cache_create=15741 cache_read=208001 out=2027 tool_orig=0 tool_deliv=0 routes=0 skips=0
+== claude-sonnet-5
+baseline_claude_code     uncached_in=10 cache_create=12289 cache_read=158560 out=1144 tool_orig=0 tool_deliv=0 routes=0 skips=0
+rtk_v0.7.6        uncached_in=9 cache_create=11909 cache_read=147338 out=1021 tool_orig=1845 tool_deliv=1648 routes=0 skips=0
+observer_rtk_full uncached_in=11 cache_create=13741 cache_read=180420 out=1299 tool_orig=2573 tool_deliv=1626 routes=62 skips=34
+headroom_v0.27.0         uncached_in=10 cache_create=17335 cache_read=240568 out=1004 tool_orig=0 tool_deliv=0 routes=0 skips=0

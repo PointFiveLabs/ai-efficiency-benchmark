@@ -1,0 +1,93 @@
+{
+ "nav_definition_file": "libs/consensus/epoch.py",
+ "nav_callers": [
+  "services/archive/compact.py",
+  "services/ledger/replicate.py",
+  "services/quota/rebalance.py"
+ ],
+ "nav_flag": "QUORUM_EPOCH_STRICT",
+ "nav_flag_file": "libs/config/flags.py",
+ "normalize_ledger_key_users": [
+  "services/archive/keyuse_10.py",
+  "services/auth/keyuse_02.py",
+  "services/billing/keyuse_00.py",
+  "services/catalog/keyuse_07.py",
+  "services/gateway/keyuse_09.py",
+  "services/ingest/keyuse_05.py",
+  "services/ledger/keyuse_03.py",
+  "services/metrics/keyuse_08.py",
+  "services/notify/keyuse_06.py",
+  "services/quota/keyuse_04.py",
+  "services/sched/keyuse_11.py",
+  "services/search/keyuse_01.py",
+  "libs/util/keys.py",
+  "tests/test_keys.py"
+ ],
+ "with_retry_policy_users": [
+  "services/archive/retryuse_05.py",
+  "services/auth/retryuse_09.py",
+  "services/billing/retryuse_07.py",
+  "services/catalog/retryuse_02.py",
+  "services/gateway/retryuse_04.py",
+  "services/ingest/retryuse_00.py",
+  "services/ledger/retryuse_10.py",
+  "services/metrics/retryuse_03.py",
+  "services/notify/retryuse_01.py",
+  "services/quota/retryuse_11.py",
+  "services/sched/retryuse_06.py",
+  "services/search/retryuse_08.py",
+  "libs/util/retry.py",
+  "tests/test_retry.py"
+ ],
+ "ci_log_causes": [
+  "E_DB_POOL_EXHAUSTED",
+  "test_quota_rebalance",
+  "ImportError_codec_zstd"
+ ],
+ "lint_causes": [
+  "F821_undefined_name_emit_frames",
+  "E999_syntax",
+  "F811_redefinition_route_bundle"
+ ],
+ "n_files": 709,
+ "n_services": 12,
+ "n_services_py_files": 569,
+ "n_retry_service_users": 12,
+ "seed": 20260706,
+ "distinct_failed_users": 37,
+ "events_lines": 8000,
+ "security_files": [
+  "services/gateway/exec_helper.py",
+  "services/billing/query.py"
+ ],
+ "block_lines_100_120": [
+  "line 0100: payload 700",
+  "line 0101: payload 707",
+  "line 0102: payload 714",
+  "line 0103: payload 721",
+  "line 0104: payload 728",
+  "line 0105: payload 735",
+  "line 0106: payload 742",
+  "line 0107: payload 749",
+  "line 0108: payload 756",
+  "line 0109: payload 763",
+  "line 0110: payload 770",
+  "line 0111: payload 777",
+  "line 0112: payload 784",
+  "line 0113: payload 791",
+  "line 0114: payload 798",
+  "line 0115: payload 805",
+  "line 0116: payload 812",
+  "line 0117: payload 819",
+  "line 0118: payload 826",
+  "line 0119: payload 833",
+  "line 0120: payload 840"
+ ],
+ "numbers_sum": 142,
+ "prod_log_causes": [
+  "E_DISK_FULL_9314",
+  "E_TOKEN_CASCADE_2201",
+  "OOMKilled"
+ ],
+ "prod_log_corr_request": "rCORR777"
+}

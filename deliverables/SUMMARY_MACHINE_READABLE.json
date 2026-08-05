@@ -1,0 +1,68 @@
+{
+ "campaign": "benchmark_validation_campaign_20260707",
+ "spend_usd": 83.54,
+ "runs": 1120,
+ "blocks": 280,
+ "infra_failures": 0,
+ "successes": 1054,
+ "failures": 66,
+ "models": {
+  "haiku": 696,
+  "sonnet": 396,
+  "opus": 28
+ },
+ "splits": {
+  "calibration": 36,
+  "characterization": 796,
+  "holdout": 288
+ },
+ "tasks": 45,
+ "families": 24,
+ "difficulty": {
+  "easy": 13,
+  "medium": 20,
+  "hard": 8,
+  "very_hard": 4
+ },
+ "repetition_agreement": {
+  "characterization": 0.929,
+  "holdout": 0.948
+ },
+ "cost_cv_median": {
+  "characterization": 0.037,
+  "holdout": 0.06
+ },
+ "headline_cps": {
+  "haiku": {
+   "baseline": 0.04423,
+   "v076": 0.04555,
+   "gate9": 0.04225,
+   "headroom": 0.06509
+  },
+  "sonnet": {
+   "baseline": 0.1133,
+   "v076": 0.10951,
+   "gate9": 0.13615,
+   "headroom": 0.15542
+  },
+  "opus": {
+   "baseline": 0.17413,
+   "v076": 0.16431,
+   "gate9": 0.20921,
+   "headroom": 0.34971
+  }
+ },
+ "holdout_reproduced": [
+  "reliability",
+  "headroom_cost_penalty",
+  "9gate_no_harm"
+ ],
+ "holdout_not_reproduced": [
+  "9gate_haiku_cost_win_on_light_mix"
+ ],
+ "judge_defect_rows": 35,
+ "excluded_tasks": [
+  "ref_ledger_key(holdout)"
+ ],
+ "fdr_robust": "headroom more expensive than every arm (char+holdout)"
+}

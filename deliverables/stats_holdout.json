@@ -1,0 +1,5568 @@
+{
+ "split": "holdout",
+ "n_rows": 288,
+ "headline": {
+  "claude-haiku-4-5|baseline_claude_code": {
+   "n": 36,
+   "success_rate": 0.889,
+   "cost_attempted": 0.03602,
+   "cost_per_success": 0.04053,
+   "mean_turns": 6.72,
+   "mean_cache_read": 121581,
+   "mean_cache_create": 12106,
+   "mean_out_tok": 1155,
+   "tool_orig": 0,
+   "tool_comp": 0,
+   "gate_routes": 0,
+   "gate_skips": 0
+  },
+  "claude-haiku-4-5|rtk_v0.7.6": {
+   "n": 36,
+   "success_rate": 0.833,
+   "cost_attempted": 0.0395,
+   "cost_per_success": 0.0474,
+   "mean_turns": 7.31,
+   "mean_cache_read": 126778,
+   "mean_cache_create": 12208,
+   "mean_out_tok": 1346,
+   "tool_orig": 136534,
+   "tool_comp": 133907,
+   "gate_routes": 0,
+   "gate_skips": 0
+  },
+  "claude-haiku-4-5|observer_rtk_full_9gate_f1d7d32": {
+   "n": 36,
+   "success_rate": 0.917,
+   "cost_attempted": 0.03886,
+   "cost_per_success": 0.04239,
+   "mean_turns": 5.36,
+   "mean_cache_read": 118641,
+   "mean_cache_create": 10803,
+   "mean_out_tok": 993,
+   "tool_orig": 110449,
+   "tool_comp": 110093,
+   "gate_routes": 32,
+   "gate_skips": 27
+  },
+  "claude-haiku-4-5|headroom_v0.27.0": {
+   "n": 36,
+   "success_rate": 0.917,
+   "cost_attempted": 0.06267,
+   "cost_per_success": 0.06837,
+   "mean_turns": 6.42,
+   "mean_cache_read": 195981,
+   "mean_cache_create": 14921,
+   "mean_out_tok": 1164,
+   "tool_orig": 0,
+   "tool_comp": 0,
+   "gate_routes": 0,
+   "gate_skips": 0
+  },
+  "claude-sonnet-5|baseline_claude_code": {
+   "n": 36,
+   "success_rate": 0.889,
+   "cost_attempted": 0.08763,
+   "cost_per_success": 0.09859,
+   "mean_turns": 4.36,
+   "mean_cache_read": 128714,
+   "mean_cache_create": 10083,
+   "mean_out_tok": 704,
+   "tool_orig": 0,
+   "tool_comp": 0,
+   "gate_routes": 0,
+   "gate_skips": 0
+  },
+  "claude-sonnet-5|rtk_v0.7.6": {
+   "n": 36,
+   "success_rate": 0.917,
+   "cost_attempted": 0.09304,
+   "cost_per_success": 0.1015,
+   "mean_turns": 4.94,
+   "mean_cache_read": 127111,
+   "mean_cache_create": 11005,
+   "mean_out_tok": 908,
+   "tool_orig": 25550,
+   "tool_comp": 24722,
+   "gate_routes": 0,
+   "gate_skips": 0
+  },
+  "claude-sonnet-5|observer_rtk_full_9gate_f1d7d32": {
+   "n": 36,
+   "success_rate": 0.917,
+   "cost_attempted": 0.09857,
+   "cost_per_success": 0.10753,
+   "mean_turns": 5,
+   "mean_cache_read": 152382,
+   "mean_cache_create": 10499,
+   "mean_out_tok": 897,
+   "tool_orig": 19321,
+   "tool_comp": 19126,
+   "gate_routes": 27,
+   "gate_skips": 18
+  },
+  "claude-sonnet-5|headroom_v0.27.0": {
+   "n": 36,
+   "success_rate": 0.917,
+   "cost_attempted": 0.12416,
+   "cost_per_success": 0.13545,
+   "mean_turns": 4.31,
+   "mean_cache_read": 187278,
+   "mean_cache_create": 15193,
+   "mean_out_tok": 690,
+   "tool_orig": 0,
+   "tool_comp": 0,
+   "gate_routes": 0,
+   "gate_skips": 0
+  }
+ },
+ "paired": {
+  "all|rtk_v0.7.6-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.004442883333333335,
+    "median": -0.0003545333333333355,
+    "lo": -0.0023107861111111116,
+    "hi": 0.015061059027777782,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "cost_both_succ": {
+    "mean": -0.0017957465909090899,
+    "median": -0.0002666166666666665,
+    "lo": -0.007771010227272723,
+    "hi": 0.002692749242424244,
+    "n_tasks": 11,
+    "n_pairs": 61
+   },
+   "success": {
+    "mean": -0.013888888888888888,
+    "median": 0.0,
+    "lo": -0.041666666666666664,
+    "hi": 0.0,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "turns": {
+    "mean": 0.5833333333333333,
+    "median": 0.16666666666666666,
+    "lo": -0.5277777777777778,
+    "hi": 2.1666666666666665,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "cache_read": {
+    "mean": 1796.9444444444448,
+    "median": 1059.25,
+    "lo": -17315.777777777777,
+    "hi": 18235.48611111111,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "out_tokens": {
+    "mean": 197.2638888888889,
+    "median": 33.0,
+    "lo": -76.84722222222223,
+    "hi": 640.125,
+    "n_tasks": 12,
+    "n_pairs": 72
+   }
+  },
+  "all|observer_rtk_full_9gate_f1d7d32-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.0068838666666666696,
+    "median": 0.0056640791666666655,
+    "lo": 0.0025209569444444462,
+    "hi": 0.011181615972222224,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "cost_both_succ": {
+    "mean": 0.00670840272727273,
+    "median": 0.007045770000000007,
+    "lo": 0.0024933287878787917,
+    "hi": 0.010948385909090913,
+    "n_tasks": 11,
+    "n_pairs": 64
+   },
+   "success": {
+    "mean": 0.027777777777777776,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.06944444444444445,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "turns": {
+    "mean": -0.3611111111111111,
+    "median": 0.08333333333333333,
+    "lo": -1.5694444444444444,
+    "hi": 0.5,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "cache_read": {
+    "mean": 10363.72222222222,
+    "median": 6120.75,
+    "lo": -7911.527777777779,
+    "hi": 27307.458333333332,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "out_tokens": {
+    "mean": 15.611111111111112,
+    "median": 35.083333333333336,
+    "lo": -211.0,
+    "hi": 186.11111111111111,
+    "n_tasks": 12,
+    "n_pairs": 72
+   }
+  },
+  "all|headroom_v0.27.0-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.03158740416666666,
+    "median": 0.023640087499999997,
+    "lo": 0.02111024305555555,
+    "hi": 0.04354007708333332,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "cost_both_succ": {
+    "mean": 0.02887984818181818,
+    "median": 0.023427633333333333,
+    "lo": 0.019398831363636362,
+    "hi": 0.040255412121212114,
+    "n_tasks": 11,
+    "n_pairs": 64
+   },
+   "success": {
+    "mean": 0.027777777777777776,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.06944444444444445,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "turns": {
+    "mean": -0.18055555555555555,
+    "median": 0.0,
+    "lo": -0.9722222222222222,
+    "hi": 0.48611111111111105,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "cache_read": {
+    "mean": 66482.0,
+    "median": 33079.333333333336,
+    "lo": 19037.541666666668,
+    "hi": 131494.80555555556,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "out_tokens": {
+    "mean": -2.430555555555551,
+    "median": -42.75,
+    "lo": -135.98611111111111,
+    "hi": 163.22222222222223,
+    "n_tasks": 12,
+    "n_pairs": 72
+   }
+  },
+  "all|observer_rtk_full_9gate_f1d7d32-vs-rtk_v0.7.6": {
+   "cost": {
+    "mean": 0.0024409833333333343,
+    "median": 0.002064491666666669,
+    "lo": -0.006989951388888888,
+    "hi": 0.00957563541666667,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "cost_both_succ": {
+    "mean": 0.00635073878787879,
+    "median": 0.003130641666666671,
+    "lo": 0.0019446483333333338,
+    "hi": 0.010994787727272727,
+    "n_tasks": 11,
+    "n_pairs": 63
+   },
+   "success": {
+    "mean": 0.041666666666666664,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.08333333333333333,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "turns": {
+    "mean": -0.9444444444444444,
+    "median": 0.16666666666666666,
+    "lo": -3.4722222222222223,
+    "hi": 0.5555555555555556,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "cache_read": {
+    "mean": 8566.777777777777,
+    "median": 4005.4166666666665,
+    "lo": -2314.4305555555557,
+    "hi": 20560.597222222223,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "out_tokens": {
+    "mean": -181.65277777777777,
+    "median": 58.0,
+    "lo": -807.2777777777778,
+    "hi": 183.01388888888889,
+    "n_tasks": 12,
+    "n_pairs": 72
+   }
+  },
+  "all|rtk_v0.7.6-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.027144520833333328,
+    "median": -0.02170134166666664,
+    "lo": -0.038234243749999994,
+    "hi": -0.017540783333333334,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "cost_both_succ": {
+    "mean": -0.028711529848484844,
+    "median": -0.02173119,
+    "lo": -0.0421722606060606,
+    "hi": -0.017641919545454545,
+    "n_tasks": 11,
+    "n_pairs": 63
+   },
+   "success": {
+    "mean": -0.041666666666666664,
+    "median": 0.0,
+    "lo": -0.08333333333333333,
+    "hi": 0.0,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "turns": {
+    "mean": 0.7638888888888888,
+    "median": 0.41666666666666663,
+    "lo": 0.06944444444444445,
+    "hi": 1.8333333333333333,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "cache_read": {
+    "mean": -64685.055555555555,
+    "median": -29245.583333333336,
+    "lo": -117042.59722222222,
+    "hi": -27650.361111111113,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "out_tokens": {
+    "mean": 199.69444444444446,
+    "median": 67.41666666666667,
+    "lo": 30.680555555555557,
+    "hi": 489.09722222222223,
+    "n_tasks": 12,
+    "n_pairs": 72
+   }
+  },
+  "all|observer_rtk_full_9gate_f1d7d32-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.024703537499999994,
+    "median": -0.016099729166666663,
+    "lo": -0.03549455138888888,
+    "hi": -0.015226887499999996,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "cost_both_succ": {
+    "mean": -0.021599613636363632,
+    "median": -0.014426900000000001,
+    "lo": -0.031796098484848476,
+    "hi": -0.01342531818181818,
+    "n_tasks": 11,
+    "n_pairs": 66
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "turns": {
+    "mean": -0.18055555555555555,
+    "median": 0.5,
+    "lo": -1.75,
+    "hi": 0.7777777777777778,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "cache_read": {
+    "mean": -56118.277777777774,
+    "median": -41065.41666666667,
+    "lo": -105732.02777777777,
+    "hi": -24326.416666666668,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "out_tokens": {
+    "mean": 18.041666666666668,
+    "median": 124.75,
+    "lo": -336.2361111111111,
+    "hi": 235.95833333333334,
+    "n_tasks": 12,
+    "n_pairs": 72
+   }
+  },
+  "family:architecture|rtk_v0.7.6-vs-baseline_claude_code": {
+   "cost": {
+    "mean": -0.005225024999999999,
+    "median": -0.005225024999999999,
+    "lo": -0.005225024999999999,
+    "hi": -0.005225024999999999,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.005225024999999999,
+    "median": -0.005225024999999999,
+    "lo": -0.005225024999999999,
+    "hi": -0.005225024999999999,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0.3333333333333333,
+    "median": 0.3333333333333333,
+    "lo": 0.3333333333333333,
+    "hi": 0.3333333333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 2026.8333333333333,
+    "median": 2026.8333333333333,
+    "lo": 2026.8333333333333,
+    "hi": 2026.8333333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 39.166666666666664,
+    "median": 39.166666666666664,
+    "lo": 39.166666666666664,
+    "hi": 39.166666666666664,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:architecture|observer_rtk_full_9gate_f1d7d32-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.010596433333333332,
+    "median": 0.010596433333333332,
+    "lo": 0.010596433333333332,
+    "hi": 0.010596433333333332,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.010596433333333332,
+    "median": 0.010596433333333332,
+    "lo": 0.010596433333333332,
+    "hi": 0.010596433333333332,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": -0.5,
+    "median": -0.5,
+    "lo": -0.5,
+    "hi": -0.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -11867,
+    "median": -11867,
+    "lo": -11867,
+    "hi": -11867,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": -8.5,
+    "median": -8.5,
+    "lo": -8.5,
+    "hi": -8.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:architecture|headroom_v0.27.0-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.046727408333333345,
+    "median": 0.046727408333333345,
+    "lo": 0.046727408333333345,
+    "hi": 0.046727408333333345,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.046727408333333345,
+    "median": 0.046727408333333345,
+    "lo": 0.046727408333333345,
+    "hi": 0.046727408333333345,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": -0.8333333333333334,
+    "median": -0.8333333333333334,
+    "lo": -0.8333333333333334,
+    "hi": -0.8333333333333334,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 3049.5,
+    "median": 3049.5,
+    "lo": 3049.5,
+    "hi": 3049.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": -125.66666666666667,
+    "median": -125.66666666666667,
+    "lo": -125.66666666666667,
+    "hi": -125.66666666666667,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:architecture|observer_rtk_full_9gate_f1d7d32-vs-rtk_v0.7.6": {
+   "cost": {
+    "mean": 0.01582145833333333,
+    "median": 0.01582145833333333,
+    "lo": 0.01582145833333333,
+    "hi": 0.01582145833333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.01582145833333333,
+    "median": 0.01582145833333333,
+    "lo": 0.01582145833333333,
+    "hi": 0.01582145833333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": -0.8333333333333334,
+    "median": -0.8333333333333334,
+    "lo": -0.8333333333333334,
+    "hi": -0.8333333333333334,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -13893.833333333334,
+    "median": -13893.833333333334,
+    "lo": -13893.833333333334,
+    "hi": -13893.833333333334,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": -47.666666666666664,
+    "median": -47.666666666666664,
+    "lo": -47.666666666666664,
+    "hi": -47.666666666666664,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:architecture|rtk_v0.7.6-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.05195243333333334,
+    "median": -0.05195243333333334,
+    "lo": -0.05195243333333334,
+    "hi": -0.05195243333333334,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.05195243333333334,
+    "median": -0.05195243333333334,
+    "lo": -0.05195243333333334,
+    "hi": -0.05195243333333334,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 1.1666666666666667,
+    "median": 1.1666666666666667,
+    "lo": 1.1666666666666667,
+    "hi": 1.1666666666666667,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -1022.6666666666666,
+    "median": -1022.6666666666666,
+    "lo": -1022.6666666666666,
+    "hi": -1022.6666666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 164.83333333333334,
+    "median": 164.83333333333334,
+    "lo": 164.83333333333334,
+    "hi": 164.83333333333334,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:architecture|observer_rtk_full_9gate_f1d7d32-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.03613097500000001,
+    "median": -0.03613097500000001,
+    "lo": -0.03613097500000001,
+    "hi": -0.03613097500000001,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.03613097500000001,
+    "median": -0.03613097500000001,
+    "lo": -0.03613097500000001,
+    "hi": -0.03613097500000001,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0.3333333333333333,
+    "median": 0.3333333333333333,
+    "lo": 0.3333333333333333,
+    "hi": 0.3333333333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -14916.5,
+    "median": -14916.5,
+    "lo": -14916.5,
+    "hi": -14916.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 117.16666666666667,
+    "median": 117.16666666666667,
+    "lo": 117.16666666666667,
+    "hi": 117.16666666666667,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:dependency_tracing|rtk_v0.7.6-vs-baseline_claude_code": {
+   "cost": {
+    "mean": -0.00031622499999999664,
+    "median": -0.00031622499999999664,
+    "lo": -0.0003658333333333268,
+    "hi": -0.0002666166666666665,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "cost_both_succ": {
+    "mean": -0.0002510208333333289,
+    "median": -0.0002510208333333289,
+    "lo": -0.0002666166666666665,
+    "hi": -0.00023542499999999137,
+    "n_tasks": 2,
+    "n_pairs": 10
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "turns": {
+    "mean": 0,
+    "median": 0.0,
+    "lo": 0,
+    "hi": 0,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "cache_read": {
+    "mean": 86.75,
+    "median": 86.75,
+    "lo": 81.83333333333333,
+    "hi": 91.66666666666667,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "out_tokens": {
+    "mean": 11.25,
+    "median": 11.25,
+    "lo": -4.333333333333333,
+    "hi": 26.833333333333332,
+    "n_tasks": 2,
+    "n_pairs": 12
+   }
+  },
+  "family:dependency_tracing|observer_rtk_full_9gate_f1d7d32-vs-baseline_claude_code": {
+   "cost": {
+    "mean": -0.0007239291666666639,
+    "median": -0.0007239291666666639,
+    "lo": -0.002179583333333327,
+    "hi": 0.0007317249999999996,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "cost_both_succ": {
+    "mean": -0.0008828824999999969,
+    "median": -0.0008828824999999969,
+    "lo": -0.0024974899999999933,
+    "hi": 0.0007317249999999996,
+    "n_tasks": 2,
+    "n_pairs": 11
+   },
+   "success": {
+    "mean": 0.08333333333333333,
+    "median": 0.08333333333333333,
+    "lo": 0.0,
+    "hi": 0.16666666666666666,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "turns": {
+    "mean": 0.08333333333333333,
+    "median": 0.08333333333333333,
+    "lo": -0.16666666666666666,
+    "hi": 0.3333333333333333,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "cache_read": {
+    "mean": 1416.5833333333335,
+    "median": 1416.5833333333335,
+    "lo": -5246.5,
+    "hi": 8079.666666666667,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "out_tokens": {
+    "mean": 13.583333333333334,
+    "median": 13.583333333333334,
+    "lo": -28.666666666666668,
+    "hi": 55.833333333333336,
+    "n_tasks": 2,
+    "n_pairs": 12
+   }
+  },
+  "family:dependency_tracing|headroom_v0.27.0-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.014220416666666668,
+    "median": 0.014220416666666668,
+    "lo": 0.012847858333333333,
+    "hi": 0.015592975000000002,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "cost_both_succ": {
+    "mean": 0.015275264166666667,
+    "median": 0.015275264166666667,
+    "lo": 0.012847858333333333,
+    "hi": 0.01770267,
+    "n_tasks": 2,
+    "n_pairs": 11
+   },
+   "success": {
+    "mean": 0.08333333333333333,
+    "median": 0.08333333333333333,
+    "lo": 0.0,
+    "hi": 0.16666666666666666,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "turns": {
+    "mean": -0.25,
+    "median": -0.25,
+    "lo": -0.5,
+    "hi": 0,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "cache_read": {
+    "mean": 23457.5,
+    "median": 23457.5,
+    "lo": 11909.5,
+    "hi": 35005.5,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "out_tokens": {
+    "mean": -21.666666666666664,
+    "median": -21.666666666666664,
+    "lo": -60,
+    "hi": 16.666666666666668,
+    "n_tasks": 2,
+    "n_pairs": 12
+   }
+  },
+  "family:dependency_tracing|observer_rtk_full_9gate_f1d7d32-vs-rtk_v0.7.6": {
+   "cost": {
+    "mean": -0.0004077041666666672,
+    "median": -0.0004077041666666672,
+    "lo": -0.0018137500000000005,
+    "hi": 0.0009983416666666661,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "cost_both_succ": {
+    "mean": -0.0005948441666666672,
+    "median": -0.0005948441666666672,
+    "lo": -0.0021880300000000005,
+    "hi": 0.0009983416666666661,
+    "n_tasks": 2,
+    "n_pairs": 11
+   },
+   "success": {
+    "mean": 0.08333333333333333,
+    "median": 0.08333333333333333,
+    "lo": 0.0,
+    "hi": 0.16666666666666666,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "turns": {
+    "mean": 0.08333333333333333,
+    "median": 0.08333333333333333,
+    "lo": -0.16666666666666666,
+    "hi": 0.3333333333333333,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "cache_read": {
+    "mean": 1329.833333333333,
+    "median": 1329.833333333333,
+    "lo": -5338.166666666667,
+    "hi": 7997.833333333333,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "out_tokens": {
+    "mean": 2.333333333333334,
+    "median": 2.333333333333334,
+    "lo": -24.333333333333332,
+    "hi": 29,
+    "n_tasks": 2,
+    "n_pairs": 12
+   }
+  },
+  "family:dependency_tracing|rtk_v0.7.6-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.014536641666666664,
+    "median": -0.014536641666666664,
+    "lo": -0.015958808333333328,
+    "hi": -0.013114475,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "cost_both_succ": {
+    "mean": -0.015586312499999998,
+    "median": -0.015586312499999998,
+    "lo": -0.018058149999999995,
+    "hi": -0.013114475,
+    "n_tasks": 2,
+    "n_pairs": 11
+   },
+   "success": {
+    "mean": -0.08333333333333333,
+    "median": -0.08333333333333333,
+    "lo": -0.16666666666666666,
+    "hi": 0.0,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "turns": {
+    "mean": 0.25,
+    "median": 0.25,
+    "lo": 0,
+    "hi": 0.5,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "cache_read": {
+    "mean": -23370.75,
+    "median": -23370.75,
+    "lo": -34913.833333333336,
+    "hi": -11827.666666666666,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "out_tokens": {
+    "mean": 32.916666666666664,
+    "median": 32.916666666666664,
+    "lo": -21,
+    "hi": 86.83333333333333,
+    "n_tasks": 2,
+    "n_pairs": 12
+   }
+  },
+  "family:dependency_tracing|observer_rtk_full_9gate_f1d7d32-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.01494434583333333,
+    "median": -0.01494434583333333,
+    "lo": -0.017772558333333327,
+    "hi": -0.012116133333333334,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "cost_both_succ": {
+    "mean": -0.01494434583333333,
+    "median": -0.01494434583333333,
+    "lo": -0.017772558333333327,
+    "hi": -0.012116133333333334,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "turns": {
+    "mean": 0.33333333333333337,
+    "median": 0.33333333333333337,
+    "lo": -0.16666666666666666,
+    "hi": 0.8333333333333334,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "cache_read": {
+    "mean": -22040.916666666668,
+    "median": -22040.916666666668,
+    "lo": -40252,
+    "hi": -3829.8333333333335,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "out_tokens": {
+    "mean": 35.25,
+    "median": 35.25,
+    "lo": -45.333333333333336,
+    "hi": 115.83333333333333,
+    "n_tasks": 2,
+    "n_pairs": 12
+   }
+  },
+  "family:doc_grounded_impl|rtk_v0.7.6-vs-baseline_claude_code": {
+   "cost": {
+    "mean": -0.00034323333333334424,
+    "median": -0.00034323333333334424,
+    "lo": -0.00034323333333334424,
+    "hi": -0.00034323333333334424,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.00034323333333334424,
+    "median": -0.00034323333333334424,
+    "lo": -0.00034323333333334424,
+    "hi": -0.00034323333333334424,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0.3333333333333333,
+    "median": 0.3333333333333333,
+    "lo": 0.3333333333333333,
+    "hi": 0.3333333333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -12448.5,
+    "median": -12448.5,
+    "lo": -12448.5,
+    "hi": -12448.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 41.166666666666664,
+    "median": 41.166666666666664,
+    "lo": 41.166666666666664,
+    "hi": 41.166666666666664,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:doc_grounded_impl|observer_rtk_full_9gate_f1d7d32-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.012896841666666667,
+    "median": 0.012896841666666667,
+    "lo": 0.012896841666666667,
+    "hi": 0.012896841666666667,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.012896841666666667,
+    "median": 0.012896841666666667,
+    "lo": 0.012896841666666667,
+    "hi": 0.012896841666666667,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 1.3333333333333333,
+    "median": 1.3333333333333333,
+    "lo": 1.3333333333333333,
+    "hi": 1.3333333333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 33248.333333333336,
+    "median": 33248.333333333336,
+    "lo": 33248.333333333336,
+    "hi": 33248.333333333336,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 290.6666666666667,
+    "median": 290.6666666666667,
+    "lo": 290.6666666666667,
+    "hi": 290.6666666666667,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:doc_grounded_impl|headroom_v0.27.0-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.024543525,
+    "median": 0.024543525,
+    "lo": 0.024543525,
+    "hi": 0.024543525,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.024543525,
+    "median": 0.024543525,
+    "lo": 0.024543525,
+    "hi": 0.024543525,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0.5,
+    "median": 0.5,
+    "lo": 0.5,
+    "hi": 0.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 103236.5,
+    "median": 103236.5,
+    "lo": 103236.5,
+    "hi": 103236.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": -33,
+    "median": -33,
+    "lo": -33,
+    "hi": -33,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:doc_grounded_impl|observer_rtk_full_9gate_f1d7d32-vs-rtk_v0.7.6": {
+   "cost": {
+    "mean": 0.01324007500000001,
+    "median": 0.01324007500000001,
+    "lo": 0.01324007500000001,
+    "hi": 0.01324007500000001,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.01324007500000001,
+    "median": 0.01324007500000001,
+    "lo": 0.01324007500000001,
+    "hi": 0.01324007500000001,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 1,
+    "median": 1,
+    "lo": 1,
+    "hi": 1,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 45696.833333333336,
+    "median": 45696.833333333336,
+    "lo": 45696.833333333336,
+    "hi": 45696.833333333336,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 249.5,
+    "median": 249.5,
+    "lo": 249.5,
+    "hi": 249.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:doc_grounded_impl|rtk_v0.7.6-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.024886758333333342,
+    "median": -0.024886758333333342,
+    "lo": -0.024886758333333342,
+    "hi": -0.024886758333333342,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.024886758333333342,
+    "median": -0.024886758333333342,
+    "lo": -0.024886758333333342,
+    "hi": -0.024886758333333342,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": -0.16666666666666666,
+    "median": -0.16666666666666666,
+    "lo": -0.16666666666666666,
+    "hi": -0.16666666666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -115685,
+    "median": -115685,
+    "lo": -115685,
+    "hi": -115685,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 74.16666666666667,
+    "median": 74.16666666666667,
+    "lo": 74.16666666666667,
+    "hi": 74.16666666666667,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:doc_grounded_impl|observer_rtk_full_9gate_f1d7d32-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.011646683333333333,
+    "median": -0.011646683333333333,
+    "lo": -0.011646683333333333,
+    "hi": -0.011646683333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.011646683333333333,
+    "median": -0.011646683333333333,
+    "lo": -0.011646683333333333,
+    "hi": -0.011646683333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0.8333333333333334,
+    "median": 0.8333333333333334,
+    "lo": 0.8333333333333334,
+    "hi": 0.8333333333333334,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -69988.16666666667,
+    "median": -69988.16666666667,
+    "lo": -69988.16666666667,
+    "hi": -69988.16666666667,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 323.6666666666667,
+    "median": 323.6666666666667,
+    "lo": 323.6666666666667,
+    "hi": 323.6666666666667,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:exact_preservation|rtk_v0.7.6-vs-baseline_claude_code": {
+   "cost": {
+    "mean": -0.00039368333333333487,
+    "median": -0.00039368333333333487,
+    "lo": -0.00039368333333333487,
+    "hi": -0.00039368333333333487,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.00015240000000000254,
+    "median": -0.00015240000000000254,
+    "lo": -0.00015240000000000254,
+    "hi": -0.00015240000000000254,
+    "n_tasks": 1,
+    "n_pairs": 5
+   },
+   "success": {
+    "mean": -0.16666666666666666,
+    "median": -0.16666666666666666,
+    "lo": -0.16666666666666666,
+    "hi": -0.16666666666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0,
+    "median": 0,
+    "lo": 0,
+    "hi": 0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 55.166666666666664,
+    "median": 55.166666666666664,
+    "lo": 55.166666666666664,
+    "hi": 55.166666666666664,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": -29.166666666666668,
+    "median": -29.166666666666668,
+    "lo": -29.166666666666668,
+    "hi": -29.166666666666668,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:exact_preservation|observer_rtk_full_9gate_f1d7d32-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.00012063333333333451,
+    "median": 0.00012063333333333451,
+    "lo": 0.00012063333333333451,
+    "hi": 0.00012063333333333451,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.00012063333333333451,
+    "median": 0.00012063333333333451,
+    "lo": 0.00012063333333333451,
+    "hi": 0.00012063333333333451,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0,
+    "median": 0,
+    "lo": 0,
+    "hi": 0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 68.16666666666667,
+    "median": 68.16666666666667,
+    "lo": 68.16666666666667,
+    "hi": 68.16666666666667,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 57.833333333333336,
+    "median": 57.833333333333336,
+    "lo": 57.833333333333336,
+    "hi": 57.833333333333336,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:exact_preservation|headroom_v0.27.0-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.023852541666666664,
+    "median": 0.023852541666666664,
+    "lo": 0.023852541666666664,
+    "hi": 0.023852541666666664,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.023852541666666664,
+    "median": 0.023852541666666664,
+    "lo": 0.023852541666666664,
+    "hi": 0.023852541666666664,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0.16666666666666666,
+    "median": 0.16666666666666666,
+    "lo": 0.16666666666666666,
+    "hi": 0.16666666666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 23632.5,
+    "median": 23632.5,
+    "lo": 23632.5,
+    "hi": 23632.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": -74.5,
+    "median": -74.5,
+    "lo": -74.5,
+    "hi": -74.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:exact_preservation|observer_rtk_full_9gate_f1d7d32-vs-rtk_v0.7.6": {
+   "cost": {
+    "mean": 0.0005143166666666694,
+    "median": 0.0005143166666666694,
+    "lo": 0.0005143166666666694,
+    "hi": 0.0005143166666666694,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.00030245999999999604,
+    "median": -0.00030245999999999604,
+    "lo": -0.00030245999999999604,
+    "hi": -0.00030245999999999604,
+    "n_tasks": 1,
+    "n_pairs": 5
+   },
+   "success": {
+    "mean": 0.16666666666666666,
+    "median": 0.16666666666666666,
+    "lo": 0.16666666666666666,
+    "hi": 0.16666666666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0,
+    "median": 0,
+    "lo": 0,
+    "hi": 0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 13,
+    "median": 13,
+    "lo": 13,
+    "hi": 13,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 87,
+    "median": 87,
+    "lo": 87,
+    "hi": 87,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:exact_preservation|rtk_v0.7.6-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.024246225,
+    "median": -0.024246225,
+    "lo": -0.024246225,
+    "hi": -0.024246225,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.02173119,
+    "median": -0.02173119,
+    "lo": -0.02173119,
+    "hi": -0.02173119,
+    "n_tasks": 1,
+    "n_pairs": 5
+   },
+   "success": {
+    "mean": -0.16666666666666666,
+    "median": -0.16666666666666666,
+    "lo": -0.16666666666666666,
+    "hi": -0.16666666666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": -0.16666666666666666,
+    "median": -0.16666666666666666,
+    "lo": -0.16666666666666666,
+    "hi": -0.16666666666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -23577.333333333332,
+    "median": -23577.333333333332,
+    "lo": -23577.333333333332,
+    "hi": -23577.333333333332,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 45.333333333333336,
+    "median": 45.333333333333336,
+    "lo": 45.333333333333336,
+    "hi": 45.333333333333336,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:exact_preservation|observer_rtk_full_9gate_f1d7d32-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.02373190833333333,
+    "median": -0.02373190833333333,
+    "lo": -0.02373190833333333,
+    "hi": -0.02373190833333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.02373190833333333,
+    "median": -0.02373190833333333,
+    "lo": -0.02373190833333333,
+    "hi": -0.02373190833333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": -0.16666666666666666,
+    "median": -0.16666666666666666,
+    "lo": -0.16666666666666666,
+    "hi": -0.16666666666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -23564.333333333332,
+    "median": -23564.333333333332,
+    "lo": -23564.333333333332,
+    "hi": -23564.333333333332,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 132.33333333333334,
+    "median": 132.33333333333334,
+    "lo": 132.33333333333334,
+    "hi": 132.33333333333334,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:feature_impl|rtk_v0.7.6-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.012876083333333335,
+    "median": 0.012876083333333335,
+    "lo": 0.012876083333333335,
+    "hi": 0.012876083333333335,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.012876083333333335,
+    "median": 0.012876083333333335,
+    "lo": 0.012876083333333335,
+    "hi": 0.012876083333333335,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0.5,
+    "median": 0.5,
+    "lo": 0.5,
+    "hi": 0.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 34980.5,
+    "median": 34980.5,
+    "lo": 34980.5,
+    "hi": 34980.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 266,
+    "median": 266,
+    "lo": 266,
+    "hi": 266,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:feature_impl|observer_rtk_full_9gate_f1d7d32-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.016006725000000006,
+    "median": 0.016006725000000006,
+    "lo": 0.016006725000000006,
+    "hi": 0.016006725000000006,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.016006725000000006,
+    "median": 0.016006725000000006,
+    "lo": 0.016006725000000006,
+    "hi": 0.016006725000000006,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0.8333333333333334,
+    "median": 0.8333333333333334,
+    "lo": 0.8333333333333334,
+    "hi": 0.8333333333333334,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 33980.666666666664,
+    "median": 33980.666666666664,
+    "lo": 33980.666666666664,
+    "hi": 33980.666666666664,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 395,
+    "median": 395,
+    "lo": 395,
+    "hi": 395,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:feature_impl|headroom_v0.27.0-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.023427633333333333,
+    "median": 0.023427633333333333,
+    "lo": 0.023427633333333333,
+    "hi": 0.023427633333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.023427633333333333,
+    "median": 0.023427633333333333,
+    "lo": 0.023427633333333333,
+    "hi": 0.023427633333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0.16666666666666666,
+    "median": 0.16666666666666666,
+    "lo": 0.16666666666666666,
+    "hi": 0.16666666666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 83789.33333333333,
+    "median": 83789.33333333333,
+    "lo": 83789.33333333333,
+    "hi": 83789.33333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 83.5,
+    "median": 83.5,
+    "lo": 83.5,
+    "hi": 83.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:feature_impl|observer_rtk_full_9gate_f1d7d32-vs-rtk_v0.7.6": {
+   "cost": {
+    "mean": 0.003130641666666671,
+    "median": 0.003130641666666671,
+    "lo": 0.003130641666666671,
+    "hi": 0.003130641666666671,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.003130641666666671,
+    "median": 0.003130641666666671,
+    "lo": 0.003130641666666671,
+    "hi": 0.003130641666666671,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0.3333333333333333,
+    "median": 0.3333333333333333,
+    "lo": 0.3333333333333333,
+    "hi": 0.3333333333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -999.8333333333334,
+    "median": -999.8333333333334,
+    "lo": -999.8333333333334,
+    "hi": -999.8333333333334,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 129,
+    "median": 129,
+    "lo": 129,
+    "hi": 129,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:feature_impl|rtk_v0.7.6-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.01055155,
+    "median": -0.01055155,
+    "lo": -0.01055155,
+    "hi": -0.01055155,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.01055155,
+    "median": -0.01055155,
+    "lo": -0.01055155,
+    "hi": -0.01055155,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0.3333333333333333,
+    "median": 0.3333333333333333,
+    "lo": 0.3333333333333333,
+    "hi": 0.3333333333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -48808.833333333336,
+    "median": -48808.833333333336,
+    "lo": -48808.833333333336,
+    "hi": -48808.833333333336,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 182.5,
+    "median": 182.5,
+    "lo": 182.5,
+    "hi": 182.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:feature_impl|observer_rtk_full_9gate_f1d7d32-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.007420908333333329,
+    "median": -0.007420908333333329,
+    "lo": -0.007420908333333329,
+    "hi": -0.007420908333333329,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.007420908333333329,
+    "median": -0.007420908333333329,
+    "lo": -0.007420908333333329,
+    "hi": -0.007420908333333329,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0.6666666666666666,
+    "median": 0.6666666666666666,
+    "lo": 0.6666666666666666,
+    "hi": 0.6666666666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -49808.666666666664,
+    "median": -49808.666666666664,
+    "lo": -49808.666666666664,
+    "hi": -49808.666666666664,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 311.5,
+    "median": 311.5,
+    "lo": 311.5,
+    "hi": 311.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:long_session|rtk_v0.7.6-vs-baseline_claude_code": {
+   "cost": {
+    "mean": -0.0008888333333333364,
+    "median": -0.0008888333333333364,
+    "lo": -0.0008888333333333364,
+    "hi": -0.0008888333333333364,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.0008888333333333364,
+    "median": -0.0008888333333333364,
+    "lo": -0.0008888333333333364,
+    "hi": -0.0008888333333333364,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": -0.5,
+    "median": -0.5,
+    "lo": -0.5,
+    "hi": -0.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 6569.833333333333,
+    "median": 6569.833333333333,
+    "lo": 6569.833333333333,
+    "hi": 6569.833333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": -84.5,
+    "median": -84.5,
+    "lo": -84.5,
+    "hi": -84.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:long_session|observer_rtk_full_9gate_f1d7d32-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.013772408333333336,
+    "median": 0.013772408333333336,
+    "lo": 0.013772408333333336,
+    "hi": 0.013772408333333336,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.013772408333333336,
+    "median": 0.013772408333333336,
+    "lo": 0.013772408333333336,
+    "hi": 0.013772408333333336,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 1,
+    "median": 1,
+    "lo": 1,
+    "hi": 1,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 34273.5,
+    "median": 34273.5,
+    "lo": 34273.5,
+    "hi": 34273.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 305.8333333333333,
+    "median": 305.8333333333333,
+    "lo": 305.8333333333333,
+    "hi": 305.8333333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:long_session|headroom_v0.27.0-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.049901183333333314,
+    "median": 0.049901183333333314,
+    "lo": 0.049901183333333314,
+    "hi": 0.049901183333333314,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.049901183333333314,
+    "median": 0.049901183333333314,
+    "lo": 0.049901183333333314,
+    "hi": 0.049901183333333314,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0,
+    "median": 0,
+    "lo": 0,
+    "hi": 0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 96141,
+    "median": 96141,
+    "lo": 96141,
+    "hi": 96141,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 26.833333333333332,
+    "median": 26.833333333333332,
+    "lo": 26.833333333333332,
+    "hi": 26.833333333333332,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:long_session|observer_rtk_full_9gate_f1d7d32-vs-rtk_v0.7.6": {
+   "cost": {
+    "mean": 0.014661241666666673,
+    "median": 0.014661241666666673,
+    "lo": 0.014661241666666673,
+    "hi": 0.014661241666666673,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.014661241666666673,
+    "median": 0.014661241666666673,
+    "lo": 0.014661241666666673,
+    "hi": 0.014661241666666673,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 1.5,
+    "median": 1.5,
+    "lo": 1.5,
+    "hi": 1.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 27703.666666666668,
+    "median": 27703.666666666668,
+    "lo": 27703.666666666668,
+    "hi": 27703.666666666668,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 390.3333333333333,
+    "median": 390.3333333333333,
+    "lo": 390.3333333333333,
+    "hi": 390.3333333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:long_session|rtk_v0.7.6-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.050790016666666646,
+    "median": -0.050790016666666646,
+    "lo": -0.050790016666666646,
+    "hi": -0.050790016666666646,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.050790016666666646,
+    "median": -0.050790016666666646,
+    "lo": -0.050790016666666646,
+    "hi": -0.050790016666666646,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": -0.5,
+    "median": -0.5,
+    "lo": -0.5,
+    "hi": -0.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -89571.16666666667,
+    "median": -89571.16666666667,
+    "lo": -89571.16666666667,
+    "hi": -89571.16666666667,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": -111.33333333333333,
+    "median": -111.33333333333333,
+    "lo": -111.33333333333333,
+    "hi": -111.33333333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:long_session|observer_rtk_full_9gate_f1d7d32-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.036128774999999974,
+    "median": -0.036128774999999974,
+    "lo": -0.036128774999999974,
+    "hi": -0.036128774999999974,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.036128774999999974,
+    "median": -0.036128774999999974,
+    "lo": -0.036128774999999974,
+    "hi": -0.036128774999999974,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 1,
+    "median": 1,
+    "lo": 1,
+    "hi": 1,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -61867.5,
+    "median": -61867.5,
+    "lo": -61867.5,
+    "hi": -61867.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 279,
+    "median": 279,
+    "lo": 279,
+    "hi": 279,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:refactor|rtk_v0.7.6-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.05628471666666668,
+    "median": 0.05628471666666668,
+    "lo": 0.05628471666666668,
+    "hi": 0.05628471666666668,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": null,
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 8.166666666666666,
+    "median": 8.166666666666666,
+    "lo": 8.166666666666666,
+    "hi": 8.166666666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 56234.5,
+    "median": 56234.5,
+    "lo": 56234.5,
+    "hi": 56234.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 2427.8333333333335,
+    "median": 2427.8333333333335,
+    "lo": 2427.8333333333335,
+    "hi": 2427.8333333333335,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:refactor|observer_rtk_full_9gate_f1d7d32-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.016923908333333338,
+    "median": 0.016923908333333338,
+    "lo": 0.016923908333333338,
+    "hi": 0.016923908333333338,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": null,
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": -5.833333333333333,
+    "median": -5.833333333333333,
+    "lo": -5.833333333333333,
+    "hi": -5.833333333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 64676.166666666664,
+    "median": 64676.166666666664,
+    "lo": 64676.166666666664,
+    "hi": 64676.166666666664,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": -1002.1666666666666,
+    "median": -1002.1666666666666,
+    "lo": -1002.1666666666666,
+    "hi": -1002.1666666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:refactor|headroom_v0.27.0-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.0757706083333333,
+    "median": 0.0757706083333333,
+    "lo": 0.0757706083333333,
+    "hi": 0.0757706083333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": null,
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 2.1666666666666665,
+    "median": 2.1666666666666665,
+    "lo": 2.1666666666666665,
+    "hi": 2.1666666666666665,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 366731,
+    "median": 366731,
+    "lo": 366731,
+    "hi": 366731,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 742.8333333333334,
+    "median": 742.8333333333334,
+    "lo": 742.8333333333334,
+    "hi": 742.8333333333334,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:refactor|observer_rtk_full_9gate_f1d7d32-vs-rtk_v0.7.6": {
+   "cost": {
+    "mean": -0.03936080833333334,
+    "median": -0.03936080833333334,
+    "lo": -0.03936080833333334,
+    "hi": -0.03936080833333334,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": null,
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": -14,
+    "median": -14,
+    "lo": -14,
+    "hi": -14,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 8441.666666666666,
+    "median": 8441.666666666666,
+    "lo": 8441.666666666666,
+    "hi": 8441.666666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": -3430,
+    "median": -3430,
+    "lo": -3430,
+    "hi": -3430,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:refactor|rtk_v0.7.6-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.019485891666666623,
+    "median": -0.019485891666666623,
+    "lo": -0.019485891666666623,
+    "hi": -0.019485891666666623,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": null,
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 6,
+    "median": 6,
+    "lo": 6,
+    "hi": 6,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -310496.5,
+    "median": -310496.5,
+    "lo": -310496.5,
+    "hi": -310496.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 1685,
+    "median": 1685,
+    "lo": 1685,
+    "hi": 1685,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:refactor|observer_rtk_full_9gate_f1d7d32-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.05884669999999996,
+    "median": -0.05884669999999996,
+    "lo": -0.05884669999999996,
+    "hi": -0.05884669999999996,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": null,
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": -8,
+    "median": -8,
+    "lo": -8,
+    "hi": -8,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -302054.8333333333,
+    "median": -302054.8333333333,
+    "lo": -302054.8333333333,
+    "hi": -302054.8333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": -1745,
+    "median": -1745,
+    "lo": -1745,
+    "hi": -1745,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:semantic_search|rtk_v0.7.6-vs-baseline_claude_code": {
+   "cost": {
+    "mean": -0.009128499999999996,
+    "median": -0.009128499999999996,
+    "lo": -0.009128499999999996,
+    "hi": -0.009128499999999996,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.02628328749999999,
+    "median": -0.02628328749999999,
+    "lo": -0.02628328749999999,
+    "hi": -0.02628328749999999,
+    "n_tasks": 1,
+    "n_pairs": 4
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": -2.6666666666666665,
+    "median": -2.6666666666666665,
+    "lo": -2.6666666666666665,
+    "hi": -2.6666666666666665,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -81251.33333333333,
+    "median": -81251.33333333333,
+    "lo": -81251.33333333333,
+    "hi": -81251.33333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": -430,
+    "median": -430,
+    "lo": -430,
+    "hi": -430,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:semantic_search|observer_rtk_full_9gate_f1d7d32-vs-baseline_claude_code": {
+   "cost": {
+    "mean": -0.0013820749999999965,
+    "median": -0.0013820749999999965,
+    "lo": -0.0013820749999999965,
+    "hi": -0.0013820749999999965,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.007045770000000007,
+    "median": 0.007045770000000007,
+    "lo": 0.007045770000000007,
+    "hi": 0.007045770000000007,
+    "n_tasks": 1,
+    "n_pairs": 5
+   },
+   "success": {
+    "mean": 0.16666666666666666,
+    "median": 0.16666666666666666,
+    "lo": 0.16666666666666666,
+    "hi": 0.16666666666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": -2,
+    "median": -2,
+    "lo": -2,
+    "hi": -2,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -60289.333333333336,
+    "median": -60289.333333333336,
+    "lo": -60289.333333333336,
+    "hi": -60289.333333333336,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": -204.33333333333334,
+    "median": -204.33333333333334,
+    "lo": -204.33333333333334,
+    "hi": -204.33333333333334,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:semantic_search|headroom_v0.27.0-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.05862841666666666,
+    "median": 0.05862841666666666,
+    "lo": 0.05862841666666666,
+    "hi": 0.05862841666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.07091881,
+    "median": 0.07091881,
+    "lo": 0.07091881,
+    "hi": 0.07091881,
+    "n_tasks": 1,
+    "n_pairs": 5
+   },
+   "success": {
+    "mean": 0.16666666666666666,
+    "median": 0.16666666666666666,
+    "lo": 0.16666666666666666,
+    "hi": 0.16666666666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": -3.6666666666666665,
+    "median": -3.6666666666666665,
+    "lo": -3.6666666666666665,
+    "hi": -3.6666666666666665,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -62878.666666666664,
+    "median": -62878.666666666664,
+    "lo": -62878.666666666664,
+    "hi": -62878.666666666664,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": -477.8333333333333,
+    "median": -477.8333333333333,
+    "lo": -477.8333333333333,
+    "hi": -477.8333333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:semantic_search|observer_rtk_full_9gate_f1d7d32-vs-rtk_v0.7.6": {
+   "cost": {
+    "mean": 0.007746424999999998,
+    "median": 0.007746424999999998,
+    "lo": 0.007746424999999998,
+    "hi": 0.007746424999999998,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.010142999999999998,
+    "median": 0.010142999999999998,
+    "lo": 0.010142999999999998,
+    "hi": 0.010142999999999998,
+    "n_tasks": 1,
+    "n_pairs": 5
+   },
+   "success": {
+    "mean": 0.16666666666666666,
+    "median": 0.16666666666666666,
+    "lo": 0.16666666666666666,
+    "hi": 0.16666666666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0.6666666666666666,
+    "median": 0.6666666666666666,
+    "lo": 0.6666666666666666,
+    "hi": 0.6666666666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 20962,
+    "median": 20962,
+    "lo": 20962,
+    "hi": 20962,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 225.66666666666666,
+    "median": 225.66666666666666,
+    "lo": 225.66666666666666,
+    "hi": 225.66666666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:semantic_search|rtk_v0.7.6-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.06775691666666667,
+    "median": -0.06775691666666667,
+    "lo": -0.06775691666666667,
+    "hi": -0.06775691666666667,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.07775107999999999,
+    "median": -0.07775107999999999,
+    "lo": -0.07775107999999999,
+    "hi": -0.07775107999999999,
+    "n_tasks": 1,
+    "n_pairs": 5
+   },
+   "success": {
+    "mean": -0.16666666666666666,
+    "median": -0.16666666666666666,
+    "lo": -0.16666666666666666,
+    "hi": -0.16666666666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 1,
+    "median": 1,
+    "lo": 1,
+    "hi": 1,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -18372.666666666668,
+    "median": -18372.666666666668,
+    "lo": -18372.666666666668,
+    "hi": -18372.666666666668,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 47.833333333333336,
+    "median": 47.833333333333336,
+    "lo": 47.833333333333336,
+    "hi": 47.833333333333336,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:semantic_search|observer_rtk_full_9gate_f1d7d32-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.06001049166666666,
+    "median": -0.06001049166666666,
+    "lo": -0.06001049166666666,
+    "hi": -0.06001049166666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.06001049166666666,
+    "median": -0.06001049166666666,
+    "lo": -0.06001049166666666,
+    "hi": -0.06001049166666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 1.6666666666666667,
+    "median": 1.6666666666666667,
+    "lo": 1.6666666666666667,
+    "hi": 1.6666666666666667,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 2589.3333333333335,
+    "median": 2589.3333333333335,
+    "lo": 2589.3333333333335,
+    "hi": 2589.3333333333335,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 273.5,
+    "median": 273.5,
+    "lo": 273.5,
+    "hi": 273.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:structured_data|rtk_v0.7.6-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.0011418749999999988,
+    "median": 0.0011418749999999988,
+    "lo": 0.0011418749999999988,
+    "hi": 0.0011418749999999988,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.0011418749999999988,
+    "median": 0.0011418749999999988,
+    "lo": 0.0011418749999999988,
+    "hi": 0.0011418749999999988,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0.3333333333333333,
+    "median": 0.3333333333333333,
+    "lo": 0.3333333333333333,
+    "hi": 0.3333333333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 8177,
+    "median": 8177,
+    "lo": 8177,
+    "hi": 8177,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 52.833333333333336,
+    "median": 52.833333333333336,
+    "lo": 52.833333333333336,
+    "hi": 52.833333333333336,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:structured_data|observer_rtk_full_9gate_f1d7d32-vs-baseline_claude_code": {
+   "cost": {
+    "mean": -0.00179915,
+    "median": -0.00179915,
+    "lo": -0.00179915,
+    "hi": -0.00179915,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.00179915,
+    "median": -0.00179915,
+    "lo": -0.00179915,
+    "hi": -0.00179915,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": -0.5,
+    "median": -0.5,
+    "lo": -0.5,
+    "hi": -0.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -12014,
+    "median": -12014,
+    "lo": -12014,
+    "hi": -12014,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": -23.333333333333332,
+    "median": -23.333333333333332,
+    "lo": -23.333333333333332,
+    "hi": -23.333333333333332,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:structured_data|headroom_v0.27.0-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.01262775,
+    "median": 0.01262775,
+    "lo": 0.01262775,
+    "hi": 0.01262775,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.01262775,
+    "median": 0.01262775,
+    "lo": 0.01262775,
+    "hi": 0.01262775,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": -0.16666666666666666,
+    "median": -0.16666666666666666,
+    "lo": -0.16666666666666666,
+    "hi": -0.16666666666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 31153.166666666668,
+    "median": 31153.166666666668,
+    "lo": 31153.166666666668,
+    "hi": 31153.166666666668,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": -74.33333333333333,
+    "median": -74.33333333333333,
+    "lo": -74.33333333333333,
+    "hi": -74.33333333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:structured_data|observer_rtk_full_9gate_f1d7d32-vs-rtk_v0.7.6": {
+   "cost": {
+    "mean": -0.0029410249999999986,
+    "median": -0.0029410249999999986,
+    "lo": -0.0029410249999999986,
+    "hi": -0.0029410249999999986,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.0029410249999999986,
+    "median": -0.0029410249999999986,
+    "lo": -0.0029410249999999986,
+    "hi": -0.0029410249999999986,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": -0.8333333333333334,
+    "median": -0.8333333333333334,
+    "lo": -0.8333333333333334,
+    "hi": -0.8333333333333334,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -20191,
+    "median": -20191,
+    "lo": -20191,
+    "hi": -20191,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": -76.16666666666667,
+    "median": -76.16666666666667,
+    "lo": -76.16666666666667,
+    "hi": -76.16666666666667,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:structured_data|rtk_v0.7.6-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.011485875000000001,
+    "median": -0.011485875000000001,
+    "lo": -0.011485875000000001,
+    "hi": -0.011485875000000001,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.011485875000000001,
+    "median": -0.011485875000000001,
+    "lo": -0.011485875000000001,
+    "hi": -0.011485875000000001,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0.5,
+    "median": 0.5,
+    "lo": 0.5,
+    "hi": 0.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -22976.166666666668,
+    "median": -22976.166666666668,
+    "lo": -22976.166666666668,
+    "hi": -22976.166666666668,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 127.16666666666667,
+    "median": 127.16666666666667,
+    "lo": 127.16666666666667,
+    "hi": 127.16666666666667,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:structured_data|observer_rtk_full_9gate_f1d7d32-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.014426900000000001,
+    "median": -0.014426900000000001,
+    "lo": -0.014426900000000001,
+    "hi": -0.014426900000000001,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.014426900000000001,
+    "median": -0.014426900000000001,
+    "lo": -0.014426900000000001,
+    "hi": -0.014426900000000001,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": -0.3333333333333333,
+    "median": -0.3333333333333333,
+    "lo": -0.3333333333333333,
+    "hi": -0.3333333333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -43167.166666666664,
+    "median": -43167.166666666664,
+    "lo": -43167.166666666664,
+    "hi": -43167.166666666664,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 51,
+    "median": 51,
+    "lo": 51,
+    "hi": 51,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:symbol_location|rtk_v0.7.6-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.0012551750000000007,
+    "median": 0.0012551750000000007,
+    "lo": 0.0012551750000000007,
+    "hi": 0.0012551750000000007,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.0012551750000000007,
+    "median": 0.0012551750000000007,
+    "lo": 0.0012551750000000007,
+    "hi": 0.0012551750000000007,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0.5,
+    "median": 0.5,
+    "lo": 0.5,
+    "hi": 0.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 12158.666666666666,
+    "median": 12158.666666666666,
+    "lo": 12158.666666666666,
+    "hi": 12158.666666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 53.166666666666664,
+    "median": 53.166666666666664,
+    "lo": 53.166666666666664,
+    "hi": 53.166666666666664,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:symbol_location|observer_rtk_full_9gate_f1d7d32-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.0004210833333333364,
+    "median": 0.0004210833333333364,
+    "lo": 0.0004210833333333364,
+    "hi": 0.0004210833333333364,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.0004210833333333364,
+    "median": 0.0004210833333333364,
+    "lo": 0.0004210833333333364,
+    "hi": 0.0004210833333333364,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0.16666666666666666,
+    "median": 0.16666666666666666,
+    "lo": 0.16666666666666666,
+    "hi": 0.16666666666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 4161.833333333333,
+    "median": 4161.833333333333,
+    "lo": 4161.833333333333,
+    "hi": 4161.833333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 14.333333333333334,
+    "median": 14.333333333333334,
+    "lo": 14.333333333333334,
+    "hi": 14.333333333333334,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:symbol_location|headroom_v0.27.0-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.012843683333333331,
+    "median": 0.012843683333333331,
+    "lo": 0.012843683333333331,
+    "hi": 0.012843683333333331,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.012843683333333331,
+    "median": 0.012843683333333331,
+    "lo": 0.012843683333333331,
+    "hi": 0.012843683333333331,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0,
+    "median": 0,
+    "lo": 0,
+    "hi": 0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 28842.666666666668,
+    "median": 28842.666666666668,
+    "lo": 28842.666666666668,
+    "hi": 28842.666666666668,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": -1.1666666666666667,
+    "median": -1.1666666666666667,
+    "lo": -1.1666666666666667,
+    "hi": -1.1666666666666667,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:symbol_location|observer_rtk_full_9gate_f1d7d32-vs-rtk_v0.7.6": {
+   "cost": {
+    "mean": -0.0008340916666666644,
+    "median": -0.0008340916666666644,
+    "lo": -0.0008340916666666644,
+    "hi": -0.0008340916666666644,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.0008340916666666644,
+    "median": -0.0008340916666666644,
+    "lo": -0.0008340916666666644,
+    "hi": -0.0008340916666666644,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": -0.3333333333333333,
+    "median": -0.3333333333333333,
+    "lo": -0.3333333333333333,
+    "hi": -0.3333333333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -7996.833333333333,
+    "median": -7996.833333333333,
+    "lo": -7996.833333333333,
+    "hi": -7996.833333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": -38.833333333333336,
+    "median": -38.833333333333336,
+    "lo": -38.833333333333336,
+    "hi": -38.833333333333336,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:symbol_location|rtk_v0.7.6-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.01158850833333333,
+    "median": -0.01158850833333333,
+    "lo": -0.01158850833333333,
+    "hi": -0.01158850833333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.01158850833333333,
+    "median": -0.01158850833333333,
+    "lo": -0.01158850833333333,
+    "hi": -0.01158850833333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0.5,
+    "median": 0.5,
+    "lo": 0.5,
+    "hi": 0.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -16684,
+    "median": -16684,
+    "lo": -16684,
+    "hi": -16684,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 54.333333333333336,
+    "median": 54.333333333333336,
+    "lo": 54.333333333333336,
+    "hi": 54.333333333333336,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:symbol_location|observer_rtk_full_9gate_f1d7d32-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.012422599999999995,
+    "median": -0.012422599999999995,
+    "lo": -0.012422599999999995,
+    "hi": -0.012422599999999995,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.012422599999999995,
+    "median": -0.012422599999999995,
+    "lo": -0.012422599999999995,
+    "hi": -0.012422599999999995,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0.16666666666666666,
+    "median": 0.16666666666666666,
+    "lo": 0.16666666666666666,
+    "hi": 0.16666666666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -24680.833333333332,
+    "median": -24680.833333333332,
+    "lo": -24680.833333333332,
+    "hi": -24680.833333333332,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 15.5,
+    "median": 15.5,
+    "lo": 15.5,
+    "hi": 15.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:test_repair|rtk_v0.7.6-vs-baseline_claude_code": {
+   "cost": {
+    "mean": -0.0016315249999999913,
+    "median": -0.0016315249999999913,
+    "lo": -0.0016315249999999913,
+    "hi": -0.0016315249999999913,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.0016315249999999913,
+    "median": -0.0016315249999999913,
+    "lo": -0.0016315249999999913,
+    "hi": -0.0016315249999999913,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0,
+    "median": 0,
+    "lo": 0,
+    "hi": 0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -5112.833333333333,
+    "median": -5112.833333333333,
+    "lo": -5112.833333333333,
+    "hi": -5112.833333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 8.166666666666666,
+    "median": 8.166666666666666,
+    "lo": 8.166666666666666,
+    "hi": 8.166666666666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:test_repair|observer_rtk_full_9gate_f1d7d32-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.016497450000000004,
+    "median": 0.016497450000000004,
+    "lo": 0.016497450000000004,
+    "hi": 0.016497450000000004,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.016497450000000004,
+    "median": 0.016497450000000004,
+    "lo": 0.016497450000000004,
+    "hi": 0.016497450000000004,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 1,
+    "median": 1,
+    "lo": 1,
+    "hi": 1,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 35293.166666666664,
+    "median": 35293.166666666664,
+    "lo": 35293.166666666664,
+    "hi": 35293.166666666664,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 334.8333333333333,
+    "median": 334.8333333333333,
+    "lo": 334.8333333333333,
+    "hi": 334.8333333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:test_repair|headroom_v0.27.0-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.022285266666666668,
+    "median": 0.022285266666666668,
+    "lo": 0.022285266666666668,
+    "hi": 0.022285266666666668,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.022285266666666668,
+    "median": 0.022285266666666668,
+    "lo": 0.022285266666666668,
+    "hi": 0.022285266666666668,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0,
+    "median": 0,
+    "lo": 0,
+    "hi": 0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 77172,
+    "median": 77172,
+    "lo": 77172,
+    "hi": 77172,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": -52.5,
+    "median": -52.5,
+    "lo": -52.5,
+    "hi": -52.5,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:test_repair|observer_rtk_full_9gate_f1d7d32-vs-rtk_v0.7.6": {
+   "cost": {
+    "mean": 0.018128974999999995,
+    "median": 0.018128974999999995,
+    "lo": 0.018128974999999995,
+    "hi": 0.018128974999999995,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": 0.018128974999999995,
+    "median": 0.018128974999999995,
+    "lo": 0.018128974999999995,
+    "hi": 0.018128974999999995,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 1,
+    "median": 1,
+    "lo": 1,
+    "hi": 1,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": 40406,
+    "median": 40406,
+    "lo": 40406,
+    "hi": 40406,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 326.6666666666667,
+    "median": 326.6666666666667,
+    "lo": 326.6666666666667,
+    "hi": 326.6666666666667,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:test_repair|rtk_v0.7.6-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.02391679166666666,
+    "median": -0.02391679166666666,
+    "lo": -0.02391679166666666,
+    "hi": -0.02391679166666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.02391679166666666,
+    "median": -0.02391679166666666,
+    "lo": -0.02391679166666666,
+    "hi": -0.02391679166666666,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 0,
+    "median": 0,
+    "lo": 0,
+    "hi": 0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -82284.83333333333,
+    "median": -82284.83333333333,
+    "lo": -82284.83333333333,
+    "hi": -82284.83333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 60.666666666666664,
+    "median": 60.666666666666664,
+    "lo": 60.666666666666664,
+    "hi": 60.666666666666664,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "family:test_repair|observer_rtk_full_9gate_f1d7d32-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.005787816666666667,
+    "median": -0.005787816666666667,
+    "lo": -0.005787816666666667,
+    "hi": -0.005787816666666667,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cost_both_succ": {
+    "mean": -0.005787816666666667,
+    "median": -0.005787816666666667,
+    "lo": -0.005787816666666667,
+    "hi": -0.005787816666666667,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "turns": {
+    "mean": 1,
+    "median": 1,
+    "lo": 1,
+    "hi": 1,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "cache_read": {
+    "mean": -41878.833333333336,
+    "median": -41878.833333333336,
+    "lo": -41878.833333333336,
+    "hi": -41878.833333333336,
+    "n_tasks": 1,
+    "n_pairs": 6
+   },
+   "out_tokens": {
+    "mean": 387.3333333333333,
+    "median": 387.3333333333333,
+    "lo": 387.3333333333333,
+    "hi": 387.3333333333333,
+    "n_tasks": 1,
+    "n_pairs": 6
+   }
+  },
+  "difficulty:easy|rtk_v0.7.6-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.00016521944444444637,
+    "median": -0.0003658333333333268,
+    "lo": -0.00039368333333333487,
+    "hi": 0.0012551750000000007,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "cost_both_succ": {
+    "mean": 0.00028911666666666893,
+    "median": -0.00015240000000000254,
+    "lo": -0.00023542499999999137,
+    "hi": 0.0012551750000000007,
+    "n_tasks": 3,
+    "n_pairs": 15
+   },
+   "success": {
+    "mean": -0.05555555555555555,
+    "median": 0.0,
+    "lo": -0.16666666666666666,
+    "hi": 0.0,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "turns": {
+    "mean": 0.16666666666666666,
+    "median": 0,
+    "lo": 0,
+    "hi": 0.5,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "cache_read": {
+    "mean": 4101.833333333333,
+    "median": 91.66666666666667,
+    "lo": 55.166666666666664,
+    "hi": 12158.666666666666,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "out_tokens": {
+    "mean": 6.5555555555555545,
+    "median": -4.333333333333333,
+    "lo": -29.166666666666668,
+    "hi": 53.166666666666664,
+    "n_tasks": 3,
+    "n_pairs": 18
+   }
+  },
+  "difficulty:easy|observer_rtk_full_9gate_f1d7d32-vs-baseline_claude_code": {
+   "cost": {
+    "mean": -0.0005459555555555521,
+    "median": 0.00012063333333333451,
+    "lo": -0.002179583333333327,
+    "hi": 0.0004210833333333364,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "cost_both_succ": {
+    "mean": -0.0006519244444444408,
+    "median": 0.00012063333333333451,
+    "lo": -0.0024974899999999933,
+    "hi": 0.0004210833333333364,
+    "n_tasks": 3,
+    "n_pairs": 17
+   },
+   "success": {
+    "mean": 0.05555555555555555,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.16666666666666666,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "turns": {
+    "mean": 0.0,
+    "median": 0,
+    "lo": -0.16666666666666666,
+    "hi": 0.16666666666666666,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "cache_read": {
+    "mean": -338.8333333333334,
+    "median": 68.16666666666667,
+    "lo": -5246.5,
+    "hi": 4161.833333333333,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "out_tokens": {
+    "mean": 14.5,
+    "median": 14.333333333333334,
+    "lo": -28.666666666666668,
+    "hi": 57.833333333333336,
+    "n_tasks": 3,
+    "n_pairs": 18
+   }
+  },
+  "difficulty:easy|headroom_v0.27.0-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.017429733333333332,
+    "median": 0.015592975000000002,
+    "lo": 0.012843683333333331,
+    "hi": 0.023852541666666664,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "cost_both_succ": {
+    "mean": 0.018132964999999997,
+    "median": 0.01770267,
+    "lo": 0.012843683333333331,
+    "hi": 0.023852541666666664,
+    "n_tasks": 3,
+    "n_pairs": 17
+   },
+   "success": {
+    "mean": 0.05555555555555555,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.16666666666666666,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "turns": {
+    "mean": 0.05555555555555555,
+    "median": 0,
+    "lo": 0,
+    "hi": 0.16666666666666666,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "cache_read": {
+    "mean": 29160.222222222223,
+    "median": 28842.666666666668,
+    "lo": 23632.5,
+    "hi": 35005.5,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "out_tokens": {
+    "mean": -19.666666666666668,
+    "median": -1.1666666666666667,
+    "lo": -74.5,
+    "hi": 16.666666666666668,
+    "n_tasks": 3,
+    "n_pairs": 18
+   }
+  },
+  "difficulty:easy|observer_rtk_full_9gate_f1d7d32-vs-rtk_v0.7.6": {
+   "cost": {
+    "mean": -0.0007111749999999985,
+    "median": -0.0008340916666666644,
+    "lo": -0.0018137500000000005,
+    "hi": 0.0005143166666666694,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "cost_both_succ": {
+    "mean": -0.001108193888888887,
+    "median": -0.0008340916666666644,
+    "lo": -0.0021880300000000005,
+    "hi": -0.00030245999999999604,
+    "n_tasks": 3,
+    "n_pairs": 16
+   },
+   "success": {
+    "mean": 0.1111111111111111,
+    "median": 0.16666666666666666,
+    "lo": 0.0,
+    "hi": 0.16666666666666666,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "turns": {
+    "mean": -0.16666666666666666,
+    "median": -0.16666666666666666,
+    "lo": -0.3333333333333333,
+    "hi": 0,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "cache_read": {
+    "mean": -4440.666666666667,
+    "median": -5338.166666666667,
+    "lo": -7996.833333333333,
+    "hi": 13,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "out_tokens": {
+    "mean": 7.944444444444444,
+    "median": -24.333333333333332,
+    "lo": -38.833333333333336,
+    "hi": 87,
+    "n_tasks": 3,
+    "n_pairs": 18
+   }
+  },
+  "difficulty:easy|rtk_v0.7.6-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.017264513888888885,
+    "median": -0.015958808333333328,
+    "lo": -0.024246225,
+    "hi": -0.01158850833333333,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "cost_both_succ": {
+    "mean": -0.01712594944444444,
+    "median": -0.018058149999999995,
+    "lo": -0.02173119,
+    "hi": -0.01158850833333333,
+    "n_tasks": 3,
+    "n_pairs": 16
+   },
+   "success": {
+    "mean": -0.1111111111111111,
+    "median": -0.16666666666666666,
+    "lo": -0.16666666666666666,
+    "hi": 0.0,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "turns": {
+    "mean": 0.11111111111111112,
+    "median": 0,
+    "lo": -0.16666666666666666,
+    "hi": 0.5,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "cache_read": {
+    "mean": -25058.38888888889,
+    "median": -23577.333333333332,
+    "lo": -34913.833333333336,
+    "hi": -16684,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "out_tokens": {
+    "mean": 26.222222222222225,
+    "median": 45.333333333333336,
+    "lo": -21,
+    "hi": 54.333333333333336,
+    "n_tasks": 3,
+    "n_pairs": 18
+   }
+  },
+  "difficulty:easy|observer_rtk_full_9gate_f1d7d32-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.017975688888888883,
+    "median": -0.017772558333333327,
+    "lo": -0.02373190833333333,
+    "hi": -0.012422599999999995,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "cost_both_succ": {
+    "mean": -0.017975688888888883,
+    "median": -0.017772558333333327,
+    "lo": -0.02373190833333333,
+    "hi": -0.012422599999999995,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "turns": {
+    "mean": -0.05555555555555555,
+    "median": -0.16666666666666666,
+    "lo": -0.16666666666666666,
+    "hi": 0.16666666666666666,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "cache_read": {
+    "mean": -29499.055555555555,
+    "median": -24680.833333333332,
+    "lo": -40252,
+    "hi": -23564.333333333332,
+    "n_tasks": 3,
+    "n_pairs": 18
+   },
+   "out_tokens": {
+    "mean": 34.16666666666667,
+    "median": 15.5,
+    "lo": -45.333333333333336,
+    "hi": 132.33333333333334,
+    "n_tasks": 3,
+    "n_pairs": 18
+   }
+  },
+  "difficulty:medium|rtk_v0.7.6-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.008976610714285717,
+    "median": -0.0002666166666666665,
+    "lo": -0.0016989690476190492,
+    "hi": 0.025836252380952385,
+    "n_tasks": 7,
+    "n_pairs": 42
+   },
+   "cost_both_succ": {
+    "mean": 0.0010919263888888888,
+    "median": -0.00030492500000000537,
+    "lo": -0.002523841666666668,
+    "hi": 0.006279194444444441,
+    "n_tasks": 6,
+    "n_pairs": 36
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 7,
+    "n_pairs": 42
+   },
+   "turns": {
+    "mean": 1.380952380952381,
+    "median": 0.3333333333333333,
+    "lo": 0.14285714285714285,
+    "hi": 3.6666666666666665,
+    "n_tasks": 7,
+    "n_pairs": 42
+   },
+   "cache_read": {
+    "mean": 11991.333333333334,
+    "median": 2026.8333333333333,
+    "lo": -3072.928571428571,
+    "hi": 30339.928571428572,
+    "n_tasks": 7,
+    "n_pairs": 42
+   },
+   "out_tokens": {
+    "mean": 408.8571428571429,
+    "median": 41.166666666666664,
+    "lo": 30.69047619047619,
+    "hi": 1094.095238095238,
+    "n_tasks": 7,
+    "n_pairs": 42
+   }
+  },
+  "difficulty:medium|observer_rtk_full_9gate_f1d7d32-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.010264847619047621,
+    "median": 0.012896841666666667,
+    "lo": 0.004574033333333334,
+    "hi": 0.01519181666666667,
+    "n_tasks": 7,
+    "n_pairs": 42
+   },
+   "cost_both_succ": {
+    "mean": 0.009155004166666668,
+    "median": 0.0117466375,
+    "lo": 0.0035597374999999996,
+    "hi": 0.014615358333333335,
+    "n_tasks": 6,
+    "n_pairs": 36
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 7,
+    "n_pairs": 42
+   },
+   "turns": {
+    "mean": -0.47619047619047616,
+    "median": 0.3333333333333333,
+    "lo": -2.4047619047619047,
+    "hi": 0.8095238095238095,
+    "n_tasks": 7,
+    "n_pairs": 42
+   },
+   "cache_read": {
+    "mean": 21628.142857142855,
+    "median": 33248.333333333336,
+    "lo": 3105.619047619048,
+    "hi": 40940.21428571428,
+    "n_tasks": 7,
+    "n_pairs": 42
+   },
+   "out_tokens": {
+    "mean": 6.047619047619054,
+    "median": 55.833333333333336,
+    "lo": -369.6428571428571,
+    "hi": 266.0,
+    "n_tasks": 7,
+    "n_pairs": 42
+   }
+  },
+  "difficulty:medium|headroom_v0.27.0-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.031175721428571425,
+    "median": 0.023427633333333333,
+    "lo": 0.017669429761904762,
+    "hi": 0.04820519166666666,
+    "n_tasks": 7,
+    "n_pairs": 42
+   },
+   "cost_both_succ": {
+    "mean": 0.02374324027777778,
+    "median": 0.02285645,
+    "lo": 0.016147370833333334,
+    "hi": 0.03346352222222223,
+    "n_tasks": 6,
+    "n_pairs": 36
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 7,
+    "n_pairs": 42
+   },
+   "turns": {
+    "mean": 0.19047619047619044,
+    "median": 0,
+    "lo": -0.380952380952381,
+    "hi": 0.9285714285714285,
+    "n_tasks": 7,
+    "n_pairs": 42
+   },
+   "cache_read": {
+    "mean": 96720.14285714286,
+    "median": 77172,
+    "lo": 30773.595238095237,
+    "hi": 195639.92857142858,
+    "n_tasks": 7,
+    "n_pairs": 42
+   },
+   "out_tokens": {
+    "mean": 68.69047619047619,
+    "median": -52.5,
+    "lo": -76.57142857142857,
+    "hi": 305.64285714285717,
+    "n_tasks": 7,
+    "n_pairs": 42
+   }
+  },
+  "difficulty:medium|observer_rtk_full_9gate_f1d7d32-vs-rtk_v0.7.6": {
+   "cost": {
+    "mean": 0.0012882369047619053,
+    "median": 0.003130641666666671,
+    "lo": -0.013876234523809525,
+    "hi": 0.01236444166666667,
+    "n_tasks": 7,
+    "n_pairs": 42
+   },
+   "cost_both_succ": {
+    "mean": 0.00806307777777778,
+    "median": 0.00818535833333334,
+    "lo": 0.0018545611111111119,
+    "hi": 0.014232722222222218,
+    "n_tasks": 6,
+    "n_pairs": 36
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 7,
+    "n_pairs": 42
+   },
+   "turns": {
+    "mean": -1.8571428571428572,
+    "median": 0.3333333333333333,
+    "lo": -6.0476190476190474,
+    "hi": 0.5476190476190476,
+    "n_tasks": 7,
+    "n_pairs": 42
+   },
+   "cache_read": {
+    "mean": 9636.809523809525,
+    "median": 7997.833333333333,
+    "lo": -6653.857142857143,
+    "hi": 27562.309523809523,
+    "n_tasks": 7,
+    "n_pairs": 42
+   },
+   "out_tokens": {
+    "mean": -402.8095238095238,
+    "median": 29,
+    "lo": -1440.952380952381,
+    "hi": 183.64285714285714,
+    "n_tasks": 7,
+    "n_pairs": 42
+   }
+  },
+  "difficulty:medium|rtk_v0.7.6-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.022199110714285708,
+    "median": -0.019485891666666623,
+    "lo": -0.03289534166666666,
+    "hi": -0.014236811904761898,
+    "n_tasks": 7,
+    "n_pairs": 42
+   },
+   "cost_both_succ": {
+    "mean": -0.02265131388888889,
+    "median": -0.01851563333333333,
+    "lo": -0.03449550138888889,
+    "hi": -0.01340791388888889,
+    "n_tasks": 6,
+    "n_pairs": 36
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 7,
+    "n_pairs": 42
+   },
+   "turns": {
+    "mean": 1.1904761904761905,
+    "median": 0.5,
+    "lo": 0.16666666666666666,
+    "hi": 2.857142857142857,
+    "n_tasks": 7,
+    "n_pairs": 42
+   },
+   "cache_read": {
+    "mean": -84728.80952380953,
+    "median": -48808.833333333336,
+    "lo": -168470.11904761905,
+    "hi": -25579.0,
+    "n_tasks": 7,
+    "n_pairs": 42
+   },
+   "out_tokens": {
+    "mean": 340.1666666666667,
+    "median": 127.16666666666667,
+    "lo": 91.42857142857143,
+    "hi": 796.0714285714286,
+    "n_tasks": 7,
+    "n_pairs": 42
+   }
+  },
+  "difficulty:medium|observer_rtk_full_9gate_f1d7d32-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.020910873809523806,
+    "median": -0.012116133333333334,
+    "lo": -0.03550714642857141,
+    "hi": -0.00955970476190476,
+    "n_tasks": 7,
+    "n_pairs": 42
+   },
+   "cost_both_succ": {
+    "mean": -0.014588236111111113,
+    "median": -0.011881408333333333,
+    "lo": -0.023726144444444448,
+    "hi": -0.008363377777777776,
+    "n_tasks": 6,
+    "n_pairs": 36
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 7,
+    "n_pairs": 42
+   },
+   "turns": {
+    "mean": -0.6666666666666666,
+    "median": 0.6666666666666666,
+    "lo": -3.1904761904761907,
+    "hi": 0.7857142857142857,
+    "n_tasks": 7,
+    "n_pairs": 42
+   },
+   "cache_read": {
+    "mean": -75092.0,
+    "median": -43167.166666666664,
+    "lo": -155648.5,
+    "hi": -25118.85714285714,
+    "n_tasks": 7,
+    "n_pairs": 42
+   },
+   "out_tokens": {
+    "mean": -62.642857142857146,
+    "median": 117.16666666666667,
+    "lo": -652.1428571428571,
+    "hi": 288.76190476190476,
+    "n_tasks": 7,
+    "n_pairs": 42
+   }
+  },
+  "difficulty:hard|rtk_v0.7.6-vs-baseline_claude_code": {
+   "cost": {
+    "mean": -0.0050086666666666665,
+    "median": -0.0050086666666666665,
+    "lo": -0.009128499999999996,
+    "hi": -0.0008888333333333364,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "cost_both_succ": {
+    "mean": -0.013586060416666663,
+    "median": -0.013586060416666663,
+    "lo": -0.02628328749999999,
+    "hi": -0.0008888333333333364,
+    "n_tasks": 2,
+    "n_pairs": 10
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "turns": {
+    "mean": -1.5833333333333333,
+    "median": -1.5833333333333333,
+    "lo": -2.6666666666666665,
+    "hi": -0.5,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "cache_read": {
+    "mean": -37340.75,
+    "median": -37340.75,
+    "lo": -81251.33333333333,
+    "hi": 6569.833333333333,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "out_tokens": {
+    "mean": -257.25,
+    "median": -257.25,
+    "lo": -430,
+    "hi": -84.5,
+    "n_tasks": 2,
+    "n_pairs": 12
+   }
+  },
+  "difficulty:hard|observer_rtk_full_9gate_f1d7d32-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.00619516666666667,
+    "median": 0.00619516666666667,
+    "lo": -0.0013820749999999965,
+    "hi": 0.013772408333333336,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "cost_both_succ": {
+    "mean": 0.010409089166666672,
+    "median": 0.010409089166666672,
+    "lo": 0.007045770000000007,
+    "hi": 0.013772408333333336,
+    "n_tasks": 2,
+    "n_pairs": 11
+   },
+   "success": {
+    "mean": 0.08333333333333333,
+    "median": 0.08333333333333333,
+    "lo": 0.0,
+    "hi": 0.16666666666666666,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "turns": {
+    "mean": -0.5,
+    "median": -0.5,
+    "lo": -2,
+    "hi": 1,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "cache_read": {
+    "mean": -13007.916666666668,
+    "median": -13007.916666666668,
+    "lo": -60289.333333333336,
+    "hi": 34273.5,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "out_tokens": {
+    "mean": 50.749999999999986,
+    "median": 50.749999999999986,
+    "lo": -204.33333333333334,
+    "hi": 305.8333333333333,
+    "n_tasks": 2,
+    "n_pairs": 12
+   }
+  },
+  "difficulty:hard|headroom_v0.27.0-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.05426479999999999,
+    "median": 0.05426479999999999,
+    "lo": 0.049901183333333314,
+    "hi": 0.05862841666666666,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "cost_both_succ": {
+    "mean": 0.06040999666666666,
+    "median": 0.06040999666666666,
+    "lo": 0.049901183333333314,
+    "hi": 0.07091881,
+    "n_tasks": 2,
+    "n_pairs": 11
+   },
+   "success": {
+    "mean": 0.08333333333333333,
+    "median": 0.08333333333333333,
+    "lo": 0.0,
+    "hi": 0.16666666666666666,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "turns": {
+    "mean": -1.8333333333333333,
+    "median": -1.8333333333333333,
+    "lo": -3.6666666666666665,
+    "hi": 0,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "cache_read": {
+    "mean": 16631.166666666668,
+    "median": 16631.166666666668,
+    "lo": -62878.666666666664,
+    "hi": 96141,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "out_tokens": {
+    "mean": -225.5,
+    "median": -225.5,
+    "lo": -477.8333333333333,
+    "hi": 26.833333333333332,
+    "n_tasks": 2,
+    "n_pairs": 12
+   }
+  },
+  "difficulty:hard|observer_rtk_full_9gate_f1d7d32-vs-rtk_v0.7.6": {
+   "cost": {
+    "mean": 0.011203833333333336,
+    "median": 0.011203833333333336,
+    "lo": 0.007746424999999998,
+    "hi": 0.014661241666666673,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "cost_both_succ": {
+    "mean": 0.012402120833333335,
+    "median": 0.012402120833333335,
+    "lo": 0.010142999999999998,
+    "hi": 0.014661241666666673,
+    "n_tasks": 2,
+    "n_pairs": 11
+   },
+   "success": {
+    "mean": 0.08333333333333333,
+    "median": 0.08333333333333333,
+    "lo": 0.0,
+    "hi": 0.16666666666666666,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "turns": {
+    "mean": 1.0833333333333333,
+    "median": 1.0833333333333333,
+    "lo": 0.6666666666666666,
+    "hi": 1.5,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "cache_read": {
+    "mean": 24332.833333333336,
+    "median": 24332.833333333336,
+    "lo": 20962,
+    "hi": 27703.666666666668,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "out_tokens": {
+    "mean": 308.0,
+    "median": 308.0,
+    "lo": 225.66666666666666,
+    "hi": 390.3333333333333,
+    "n_tasks": 2,
+    "n_pairs": 12
+   }
+  },
+  "difficulty:hard|rtk_v0.7.6-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.059273466666666656,
+    "median": -0.059273466666666656,
+    "lo": -0.06775691666666667,
+    "hi": -0.050790016666666646,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "cost_both_succ": {
+    "mean": -0.06427054833333332,
+    "median": -0.06427054833333332,
+    "lo": -0.07775107999999999,
+    "hi": -0.050790016666666646,
+    "n_tasks": 2,
+    "n_pairs": 11
+   },
+   "success": {
+    "mean": -0.08333333333333333,
+    "median": -0.08333333333333333,
+    "lo": -0.16666666666666666,
+    "hi": 0.0,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "turns": {
+    "mean": 0.25,
+    "median": 0.25,
+    "lo": -0.5,
+    "hi": 1,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "cache_read": {
+    "mean": -53971.91666666667,
+    "median": -53971.91666666667,
+    "lo": -89571.16666666667,
+    "hi": -18372.666666666668,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "out_tokens": {
+    "mean": -31.749999999999996,
+    "median": -31.749999999999996,
+    "lo": -111.33333333333333,
+    "hi": 47.833333333333336,
+    "n_tasks": 2,
+    "n_pairs": 12
+   }
+  },
+  "difficulty:hard|observer_rtk_full_9gate_f1d7d32-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.04806963333333332,
+    "median": -0.04806963333333332,
+    "lo": -0.06001049166666666,
+    "hi": -0.036128774999999974,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "cost_both_succ": {
+    "mean": -0.04806963333333332,
+    "median": -0.04806963333333332,
+    "lo": -0.06001049166666666,
+    "hi": -0.036128774999999974,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "turns": {
+    "mean": 1.3333333333333335,
+    "median": 1.3333333333333335,
+    "lo": 1,
+    "hi": 1.6666666666666667,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "cache_read": {
+    "mean": -29639.083333333332,
+    "median": -29639.083333333332,
+    "lo": -61867.5,
+    "hi": 2589.3333333333335,
+    "n_tasks": 2,
+    "n_pairs": 12
+   },
+   "out_tokens": {
+    "mean": 276.25,
+    "median": 276.25,
+    "lo": 273.5,
+    "hi": 279,
+    "n_tasks": 2,
+    "n_pairs": 12
+   }
+  },
+  "difficulty:very_hard|rtk_v0.7.6-vs-baseline_claude_code": {
+   "cost": null,
+   "cost_both_succ": null,
+   "success": null,
+   "turns": null,
+   "cache_read": null,
+   "out_tokens": null
+  },
+  "difficulty:very_hard|observer_rtk_full_9gate_f1d7d32-vs-baseline_claude_code": {
+   "cost": null,
+   "cost_both_succ": null,
+   "success": null,
+   "turns": null,
+   "cache_read": null,
+   "out_tokens": null
+  },
+  "difficulty:very_hard|headroom_v0.27.0-vs-baseline_claude_code": {
+   "cost": null,
+   "cost_both_succ": null,
+   "success": null,
+   "turns": null,
+   "cache_read": null,
+   "out_tokens": null
+  },
+  "difficulty:very_hard|observer_rtk_full_9gate_f1d7d32-vs-rtk_v0.7.6": {
+   "cost": null,
+   "cost_both_succ": null,
+   "success": null,
+   "turns": null,
+   "cache_read": null,
+   "out_tokens": null
+  },
+  "difficulty:very_hard|rtk_v0.7.6-vs-headroom_v0.27.0": {
+   "cost": null,
+   "cost_both_succ": null,
+   "success": null,
+   "turns": null,
+   "cache_read": null,
+   "out_tokens": null
+  },
+  "difficulty:very_hard|observer_rtk_full_9gate_f1d7d32-vs-headroom_v0.27.0": {
+   "cost": null,
+   "cost_both_succ": null,
+   "success": null,
+   "turns": null,
+   "cache_read": null,
+   "out_tokens": null
+  },
+  "model:claude-haiku-4-5|rtk_v0.7.6-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.003479831944444446,
+    "median": 0.00047176666666666424,
+    "lo": -0.0023172583333333327,
+    "hi": 0.011434977777777782,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "cost_both_succ": {
+    "mean": -0.0007515992424242427,
+    "median": -0.0001648333333333328,
+    "lo": -0.003542837878787878,
+    "hi": 0.0013172553030303023,
+    "n_tasks": 11,
+    "n_pairs": 29
+   },
+   "success": {
+    "mean": -0.05555555555555555,
+    "median": 0.0,
+    "lo": -0.1388888888888889,
+    "hi": 0.0,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "turns": {
+    "mean": 0.5833333333333333,
+    "median": 0.0,
+    "lo": -0.2777777777777778,
+    "hi": 1.9444444444444444,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "cache_read": {
+    "mean": 5197.277777777778,
+    "median": 110.16666666666667,
+    "lo": -7090.638888888889,
+    "hi": 17420.777777777777,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "out_tokens": {
+    "mean": 190.66666666666666,
+    "median": 5.166666666666668,
+    "lo": -25.083333333333332,
+    "hi": 584.7222222222222,
+    "n_tasks": 12,
+    "n_pairs": 36
+   }
+  },
+  "model:claude-haiku-4-5|observer_rtk_full_9gate_f1d7d32-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.0028341027777777795,
+    "median": 0.000540666666666669,
+    "lo": -0.006272549999999997,
+    "hi": 0.012849580555555556,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "cost_both_succ": {
+    "mean": 0.006117887121212122,
+    "median": 0.0006309666666666665,
+    "lo": -0.00018611818181818167,
+    "hi": 0.015179736363636365,
+    "n_tasks": 11,
+    "n_pairs": 32
+   },
+   "success": {
+    "mean": 0.027777777777777776,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.08333333333333333,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "turns": {
+    "mean": -1.3611111111111112,
+    "median": 0.0,
+    "lo": -4.083333333333333,
+    "hi": 0.16666666666666666,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "cache_read": {
+    "mean": -2940.4444444444443,
+    "median": 20.166666666666668,
+    "lo": -10608.5,
+    "hi": 4131.75,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "out_tokens": {
+    "mean": -162.11111111111111,
+    "median": 47.83333333333333,
+    "lo": -653.5555555555555,
+    "hi": 113.25,
+    "n_tasks": 12,
+    "n_pairs": 36
+   }
+  },
+  "model:claude-haiku-4-5|headroom_v0.27.0-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.02664608611111111,
+    "median": 0.0130674,
+    "lo": 0.011454220833333334,
+    "hi": 0.04759350972222222,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "cost_both_succ": {
+    "mean": 0.02316229090909091,
+    "median": 0.013047333333333333,
+    "lo": 0.009790798484848486,
+    "hi": 0.044603428787878784,
+    "n_tasks": 11,
+    "n_pairs": 32
+   },
+   "success": {
+    "mean": 0.027777777777777776,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.08333333333333333,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "turns": {
+    "mean": -0.3055555555555556,
+    "median": 0.0,
+    "lo": -1.277777777777778,
+    "hi": 0.5277777777777778,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "cache_read": {
+    "mean": 74399.97222222222,
+    "median": 29925.333333333336,
+    "lo": 8898.36111111111,
+    "hi": 168693.8888888889,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "out_tokens": {
+    "mean": 9.27777777777779,
+    "median": -18.5,
+    "lo": -187.05555555555554,
+    "hi": 266.0,
+    "n_tasks": 12,
+    "n_pairs": 36
+   }
+  },
+  "model:claude-haiku-4-5|observer_rtk_full_9gate_f1d7d32-vs-rtk_v0.7.6": {
+   "cost": {
+    "mean": -0.0006457291666666666,
+    "median": 0.0006455916666666684,
+    "lo": -0.011572422222222222,
+    "hi": 0.008778969444444444,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "cost_both_succ": {
+    "mean": 0.003684130303030304,
+    "median": 0.0004104499999999974,
+    "lo": -0.0007583060606060588,
+    "hi": 0.01072570303030303,
+    "n_tasks": 11,
+    "n_pairs": 30
+   },
+   "success": {
+    "mean": 0.08333333333333333,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.16666666666666666,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "turns": {
+    "mean": -1.9444444444444444,
+    "median": 0.0,
+    "lo": -5.972222222222222,
+    "hi": 0.3333333333333333,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "cache_read": {
+    "mean": -8137.722222222223,
+    "median": -1138.8333333333333,
+    "lo": -24767.944444444445,
+    "hi": 7143.305555555556,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "out_tokens": {
+    "mean": -352.77777777777777,
+    "median": 49.66666666666667,
+    "lo": -1231.638888888889,
+    "hi": 125.75,
+    "n_tasks": 12,
+    "n_pairs": 36
+   }
+  },
+  "model:claude-haiku-4-5|rtk_v0.7.6-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.023166254166666664,
+    "median": -0.012695650000000001,
+    "lo": -0.037029186111111105,
+    "hi": -0.01167411388888889,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "cost_both_succ": {
+    "mean": -0.023043105303030303,
+    "median": -0.011121016666666669,
+    "lo": -0.04304421742424242,
+    "hi": -0.009462466666666667,
+    "n_tasks": 11,
+    "n_pairs": 30
+   },
+   "success": {
+    "mean": -0.08333333333333333,
+    "median": 0.0,
+    "lo": -0.16666666666666666,
+    "hi": 0.0,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "turns": {
+    "mean": 0.888888888888889,
+    "median": 0.16666666666666666,
+    "lo": 0.027777777777777762,
+    "hi": 1.8888888888888888,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "cache_read": {
+    "mean": -69202.69444444444,
+    "median": -20271.166666666664,
+    "lo": -154833.08333333334,
+    "hi": -9243.97222222222,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "out_tokens": {
+    "mean": 181.38888888888889,
+    "median": 89.33333333333334,
+    "lo": 30.055555555555554,
+    "hi": 388.72222222222223,
+    "n_tasks": 12,
+    "n_pairs": 36
+   }
+  },
+  "model:claude-haiku-4-5|observer_rtk_full_9gate_f1d7d32-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.02381198333333333,
+    "median": -0.010951124999999996,
+    "lo": -0.04227975972222221,
+    "hi": -0.009553031944444443,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "cost_both_succ": {
+    "mean": -0.0170498,
+    "median": -0.01003051666666666,
+    "lo": -0.03052324696969697,
+    "hi": -0.008572854545454544,
+    "n_tasks": 11,
+    "n_pairs": 33
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "turns": {
+    "mean": -1.0555555555555556,
+    "median": 0.0,
+    "lo": -4.527777777777778,
+    "hi": 1.111111111111111,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "cache_read": {
+    "mean": -77340.41666666667,
+    "median": -39863.333333333336,
+    "lo": -175593.55555555556,
+    "hi": -10517.861111111111,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "out_tokens": {
+    "mean": -171.38888888888889,
+    "median": 121.33333333333334,
+    "lo": -900.8611111111112,
+    "hi": 255.97222222222223,
+    "n_tasks": 12,
+    "n_pairs": 36
+   }
+  },
+  "model:claude-sonnet-5|rtk_v0.7.6-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.005405934722222223,
+    "median": 7.847499999999799e-05,
+    "lo": -0.012341668055555553,
+    "hi": 0.026568668055555557,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "cost_both_succ": {
+    "mean": -0.0028555189393939372,
+    "median": 2.664999999999612e-05,
+    "lo": -0.01541419166666666,
+    "hi": 0.006209863636363639,
+    "n_tasks": 11,
+    "n_pairs": 32
+   },
+   "success": {
+    "mean": 0.027777777777777776,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.08333333333333333,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "turns": {
+    "mean": 0.5833333333333334,
+    "median": 0.0,
+    "lo": -0.861111111111111,
+    "hi": 2.4166666666666665,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "cache_read": {
+    "mean": -1603.3888888888898,
+    "median": 148.16666666666669,
+    "lo": -31554.194444444445,
+    "hi": 21002.083333333332,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "out_tokens": {
+    "mean": 203.86111111111111,
+    "median": 19.166666666666668,
+    "lo": -134.47222222222223,
+    "hi": 698.1111111111111,
+    "n_tasks": 12,
+    "n_pairs": 36
+   }
+  },
+  "model:claude-sonnet-5|observer_rtk_full_9gate_f1d7d32-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.01093363055555556,
+    "median": 0.0001928250000000041,
+    "lo": -0.004009824999999997,
+    "hi": 0.025906545833333343,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "cost_both_succ": {
+    "mean": 0.005758771969696974,
+    "median": 0.0001744500000000019,
+    "lo": -0.007983003787878784,
+    "hi": 0.017810965151515156,
+    "n_tasks": 11,
+    "n_pairs": 32
+   },
+   "success": {
+    "mean": 0.027777777777777776,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.08333333333333333,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "turns": {
+    "mean": 0.6388888888888888,
+    "median": 0.0,
+    "lo": -0.4444444444444444,
+    "hi": 1.6388888888888888,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "cache_read": {
+    "mean": 23667.88888888889,
+    "median": 116.5,
+    "lo": -13141.888888888889,
+    "hi": 58991.166666666664,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "out_tokens": {
+    "mean": 193.33333333333334,
+    "median": 12.666666666666668,
+    "lo": 0.6944444444444478,
+    "hi": 383.5,
+    "n_tasks": 12,
+    "n_pairs": 36
+   }
+  },
+  "model:claude-sonnet-5|headroom_v0.27.0-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.03652872222222221,
+    "median": 0.030041458333333337,
+    "lo": 0.02210313333333333,
+    "hi": 0.052646015277777757,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "cost_both_succ": {
+    "mean": 0.03195354166666666,
+    "median": 0.026274983333333335,
+    "lo": 0.01905765303030303,
+    "hi": 0.04715168939393939,
+    "n_tasks": 11,
+    "n_pairs": 32
+   },
+   "success": {
+    "mean": 0.027777777777777776,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.08333333333333333,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "turns": {
+    "mean": -0.05555555555555553,
+    "median": 0.0,
+    "lo": -0.6666666666666666,
+    "hi": 0.4722222222222222,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "cache_read": {
+    "mean": 58564.02777777778,
+    "median": 38357.333333333336,
+    "lo": 28288.583333333332,
+    "hi": 94052.75,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "out_tokens": {
+    "mean": -14.13888888888889,
+    "median": -11.666666666666666,
+    "lo": -92.27777777777777,
+    "hi": 64.22222222222223,
+    "n_tasks": 12,
+    "n_pairs": 36
+   }
+  },
+  "model:claude-sonnet-5|observer_rtk_full_9gate_f1d7d32-vs-rtk_v0.7.6": {
+   "cost": {
+    "mean": 0.005527695833333335,
+    "median": 0.00011435000000000611,
+    "lo": -0.0041694041666666655,
+    "hi": 0.015314437499999996,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "cost_both_succ": {
+    "mean": 0.008891263636363639,
+    "median": 0.0001478000000000058,
+    "lo": 0.0015439500000000005,
+    "hi": 0.01709185,
+    "n_tasks": 11,
+    "n_pairs": 33
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "turns": {
+    "mean": 0.05555555555555555,
+    "median": 0.0,
+    "lo": -1.0555555555555556,
+    "hi": 0.8611111111111112,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "cache_read": {
+    "mean": 25271.277777777777,
+    "median": 10810.333333333334,
+    "lo": 6664.972222222223,
+    "hi": 45260.38888888889,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "out_tokens": {
+    "mean": -10.52777777777779,
+    "median": -2.6666666666666665,
+    "lo": -394.22222222222223,
+    "hi": 266.9166666666667,
+    "n_tasks": 12,
+    "n_pairs": 36
+   }
+  },
+  "model:claude-sonnet-5|rtk_v0.7.6-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.031122787499999992,
+    "median": -0.02373516666666666,
+    "lo": -0.04670262916666665,
+    "hi": -0.017221799999999985,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "cost_both_succ": {
+    "mean": -0.035040690909090906,
+    "median": -0.026469233333333324,
+    "lo": -0.05011694545454544,
+    "hi": -0.022644790909090908,
+    "n_tasks": 11,
+    "n_pairs": 33
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "turns": {
+    "mean": 0.6388888888888888,
+    "median": 0.0,
+    "lo": -0.22222222222222227,
+    "hi": 2.0,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "cache_read": {
+    "mean": -60167.416666666664,
+    "median": -38222.16666666667,
+    "lo": -85597.25,
+    "hi": -36349.833333333336,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "out_tokens": {
+    "mean": 218.0,
+    "median": 68.83333333333333,
+    "lo": -58.02777777777778,
+    "hi": 640.8333333333334,
+    "n_tasks": 12,
+    "n_pairs": 36
+   }
+  },
+  "model:claude-sonnet-5|observer_rtk_full_9gate_f1d7d32-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.025595091666666656,
+    "median": -0.020432674999999997,
+    "lo": -0.037645540277777764,
+    "hi": -0.015201247222222214,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "cost_both_succ": {
+    "mean": -0.026149427272727267,
+    "median": -0.02052479999999999,
+    "lo": -0.03907718787878786,
+    "hi": -0.014837543939393938,
+    "n_tasks": 11,
+    "n_pairs": 33
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "turns": {
+    "mean": 0.6944444444444444,
+    "median": 0.3333333333333333,
+    "lo": 0.1388888888888889,
+    "hi": 1.2777777777777777,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "cache_read": {
+    "mean": -34896.13888888889,
+    "median": -29956.0,
+    "lo": -49130.555555555555,
+    "hi": -22270.305555555555,
+    "n_tasks": 12,
+    "n_pairs": 36
+   },
+   "out_tokens": {
+    "mean": 207.47222222222223,
+    "median": 59.833333333333336,
+    "lo": 57.58333333333333,
+    "hi": 364.13888888888886,
+    "n_tasks": 12,
+    "n_pairs": 36
+   }
+  },
+  "effort:high|rtk_v0.7.6-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.004442883333333335,
+    "median": -0.0003545333333333355,
+    "lo": -0.0023107861111111116,
+    "hi": 0.015061059027777782,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "cost_both_succ": {
+    "mean": -0.0017957465909090899,
+    "median": -0.0002666166666666665,
+    "lo": -0.007771010227272723,
+    "hi": 0.002692749242424244,
+    "n_tasks": 11,
+    "n_pairs": 61
+   },
+   "success": {
+    "mean": -0.013888888888888888,
+    "median": 0.0,
+    "lo": -0.041666666666666664,
+    "hi": 0.0,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "turns": {
+    "mean": 0.5833333333333333,
+    "median": 0.16666666666666666,
+    "lo": -0.5277777777777778,
+    "hi": 2.1666666666666665,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "cache_read": {
+    "mean": 1796.9444444444448,
+    "median": 1059.25,
+    "lo": -17315.777777777777,
+    "hi": 18235.48611111111,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "out_tokens": {
+    "mean": 197.2638888888889,
+    "median": 33.0,
+    "lo": -76.84722222222223,
+    "hi": 640.125,
+    "n_tasks": 12,
+    "n_pairs": 72
+   }
+  },
+  "effort:high|observer_rtk_full_9gate_f1d7d32-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.0068838666666666696,
+    "median": 0.0056640791666666655,
+    "lo": 0.0025209569444444462,
+    "hi": 0.011181615972222224,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "cost_both_succ": {
+    "mean": 0.00670840272727273,
+    "median": 0.007045770000000007,
+    "lo": 0.0024933287878787917,
+    "hi": 0.010948385909090913,
+    "n_tasks": 11,
+    "n_pairs": 64
+   },
+   "success": {
+    "mean": 0.027777777777777776,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.06944444444444445,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "turns": {
+    "mean": -0.3611111111111111,
+    "median": 0.08333333333333333,
+    "lo": -1.5694444444444444,
+    "hi": 0.5,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "cache_read": {
+    "mean": 10363.72222222222,
+    "median": 6120.75,
+    "lo": -7911.527777777779,
+    "hi": 27307.458333333332,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "out_tokens": {
+    "mean": 15.611111111111112,
+    "median": 35.083333333333336,
+    "lo": -211.0,
+    "hi": 186.11111111111111,
+    "n_tasks": 12,
+    "n_pairs": 72
+   }
+  },
+  "effort:high|headroom_v0.27.0-vs-baseline_claude_code": {
+   "cost": {
+    "mean": 0.03158740416666666,
+    "median": 0.023640087499999997,
+    "lo": 0.02111024305555555,
+    "hi": 0.04354007708333332,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "cost_both_succ": {
+    "mean": 0.02887984818181818,
+    "median": 0.023427633333333333,
+    "lo": 0.019398831363636362,
+    "hi": 0.040255412121212114,
+    "n_tasks": 11,
+    "n_pairs": 64
+   },
+   "success": {
+    "mean": 0.027777777777777776,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.06944444444444445,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "turns": {
+    "mean": -0.18055555555555555,
+    "median": 0.0,
+    "lo": -0.9722222222222222,
+    "hi": 0.48611111111111105,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "cache_read": {
+    "mean": 66482.0,
+    "median": 33079.333333333336,
+    "lo": 19037.541666666668,
+    "hi": 131494.80555555556,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "out_tokens": {
+    "mean": -2.430555555555551,
+    "median": -42.75,
+    "lo": -135.98611111111111,
+    "hi": 163.22222222222223,
+    "n_tasks": 12,
+    "n_pairs": 72
+   }
+  },
+  "effort:high|observer_rtk_full_9gate_f1d7d32-vs-rtk_v0.7.6": {
+   "cost": {
+    "mean": 0.0024409833333333343,
+    "median": 0.002064491666666669,
+    "lo": -0.006989951388888888,
+    "hi": 0.00957563541666667,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "cost_both_succ": {
+    "mean": 0.00635073878787879,
+    "median": 0.003130641666666671,
+    "lo": 0.0019446483333333338,
+    "hi": 0.010994787727272727,
+    "n_tasks": 11,
+    "n_pairs": 63
+   },
+   "success": {
+    "mean": 0.041666666666666664,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.08333333333333333,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "turns": {
+    "mean": -0.9444444444444444,
+    "median": 0.16666666666666666,
+    "lo": -3.4722222222222223,
+    "hi": 0.5555555555555556,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "cache_read": {
+    "mean": 8566.777777777777,
+    "median": 4005.4166666666665,
+    "lo": -2314.4305555555557,
+    "hi": 20560.597222222223,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "out_tokens": {
+    "mean": -181.65277777777777,
+    "median": 58.0,
+    "lo": -807.2777777777778,
+    "hi": 183.01388888888889,
+    "n_tasks": 12,
+    "n_pairs": 72
+   }
+  },
+  "effort:high|rtk_v0.7.6-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.027144520833333328,
+    "median": -0.02170134166666664,
+    "lo": -0.038234243749999994,
+    "hi": -0.017540783333333334,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "cost_both_succ": {
+    "mean": -0.028711529848484844,
+    "median": -0.02173119,
+    "lo": -0.0421722606060606,
+    "hi": -0.017641919545454545,
+    "n_tasks": 11,
+    "n_pairs": 63
+   },
+   "success": {
+    "mean": -0.041666666666666664,
+    "median": 0.0,
+    "lo": -0.08333333333333333,
+    "hi": 0.0,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "turns": {
+    "mean": 0.7638888888888888,
+    "median": 0.41666666666666663,
+    "lo": 0.06944444444444445,
+    "hi": 1.8333333333333333,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "cache_read": {
+    "mean": -64685.055555555555,
+    "median": -29245.583333333336,
+    "lo": -117042.59722222222,
+    "hi": -27650.361111111113,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "out_tokens": {
+    "mean": 199.69444444444446,
+    "median": 67.41666666666667,
+    "lo": 30.680555555555557,
+    "hi": 489.09722222222223,
+    "n_tasks": 12,
+    "n_pairs": 72
+   }
+  },
+  "effort:high|observer_rtk_full_9gate_f1d7d32-vs-headroom_v0.27.0": {
+   "cost": {
+    "mean": -0.024703537499999994,
+    "median": -0.016099729166666663,
+    "lo": -0.03549455138888888,
+    "hi": -0.015226887499999996,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "cost_both_succ": {
+    "mean": -0.021599613636363632,
+    "median": -0.014426900000000001,
+    "lo": -0.031796098484848476,
+    "hi": -0.01342531818181818,
+    "n_tasks": 11,
+    "n_pairs": 66
+   },
+   "success": {
+    "mean": 0.0,
+    "median": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "turns": {
+    "mean": -0.18055555555555555,
+    "median": 0.5,
+    "lo": -1.75,
+    "hi": 0.7777777777777778,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "cache_read": {
+    "mean": -56118.277777777774,
+    "median": -41065.41666666667,
+    "lo": -105732.02777777777,
+    "hi": -24326.416666666668,
+    "n_tasks": 12,
+    "n_pairs": 72
+   },
+   "out_tokens": {
+    "mean": 18.041666666666668,
+    "median": 124.75,
+    "lo": -336.2361111111111,
+    "hi": 235.95833333333334,
+    "n_tasks": 12,
+    "n_pairs": 72
+   }
+  }
+ },
+ "fdr_kept_cost_contrasts": [
+  "effort:high|headroom_v0.27.0-vs-baseline_claude_code",
+  "effort:high|observer_rtk_full_9gate_f1d7d32-vs-baseline_claude_code",
+  "effort:high|observer_rtk_full_9gate_f1d7d32-vs-headroom_v0.27.0",
+  "effort:high|rtk_v0.7.6-vs-headroom_v0.27.0",
+  "model:claude-sonnet-5|headroom_v0.27.0-vs-baseline_claude_code",
+  "model:claude-sonnet-5|observer_rtk_full_9gate_f1d7d32-vs-headroom_v0.27.0",
+  "model:claude-sonnet-5|rtk_v0.7.6-vs-headroom_v0.27.0"
+ ],
+ "repetition": {
+  "success_agreement": 0.948,
+  "cost_cv_median": 0.06,
+  "n_rep_groups": 96
+ },
+ "ordering": {
+  "claude-haiku-4-5|high": [
+   "baseline_claude_code",
+   "observer_rtk_full_9gate_f1d7d32",
+   "rtk_v0.7.6",
+   "headroom_v0.27.0"
+  ],
+  "claude-sonnet-5|high": [
+   "baseline_claude_code",
+   "rtk_v0.7.6",
+   "observer_rtk_full_9gate_f1d7d32",
+   "headroom_v0.27.0"
+  ]
+ },
+ "leave_one_out_9gate_vs_baseline_cost": {
+  "arch_requests_layers": 0.00655,
+  "data_failed_users_shell": 0.00767,
+  "dep_synth_epoch_callers": 0.00744,
+  "dep_synth_retry_users": 0.00771,
+  "docimpl_flags_doc": 0.00634,
+  "exact_block_lines": 0.0075,
+  "feat_lru": 0.00605,
+  "loc_cobra_exactargs": 0.00747,
+  "long_synth_ops": 0.00626,
+  "ref_ledger_key": 0.00597,
+  "sem_requests_proxyenv": 0.00764,
+  "testfix_window": 0.00601
+ }
+}

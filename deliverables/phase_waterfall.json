@@ -1,0 +1,978 @@
+{
+ "v076|ALL": {
+  "P1_orientation": {
+   "cost": 0.00029,
+   "wall_proxy_s": 0.15759,
+   "out_tok": -2.73123,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 183.76577,
+   "turns": 0.01802,
+   "in_tok": 13.43393,
+   "cr_tok": 364.88438
+  },
+  "P2_retrieval": {
+   "wall_proxy_s": -0.01151,
+   "repeat_calls": 0.32444,
+   "repeat_tok": 195.90222,
+   "turns": -0.08419,
+   "tool_deliv_tok": 5.57607,
+   "tool_calls": -0.08419,
+   "in_tok": -34.8966,
+   "cr_tok": -391.83752,
+   "out_tok": -35.24077,
+   "cc_tok": 6.01477,
+   "cost": -0.00168
+  },
+  "P3_diagnosis": {
+   "cost": -0.00054,
+   "wall_proxy_s": 0.07576,
+   "out_tok": 17.51878,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 544.07512,
+   "turns": -0.00469,
+   "in_tok": -20.9061,
+   "cr_tok": 907.93192
+  },
+  "P8_final_response": {
+   "cost": -0.00011,
+   "wall_proxy_s": 0.13786,
+   "out_tok": -0.7342,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": -19.625,
+   "turns": 0.00575,
+   "in_tok": -0.03305,
+   "cr_tok": 280.53879
+  },
+  "ambiguous_or_mixed": {
+   "cost": 0.00092,
+   "wall_proxy_s": 0.23837,
+   "out_tok": 25.64228,
+   "tool_calls": 0.09756,
+   "tool_deliv_tok": 22.69106,
+   "cc_tok": 414.39837,
+   "turns": 0.09756,
+   "in_tok": 80.93496,
+   "cr_tok": 456.82114
+  },
+  "P5_implementation": {
+   "cost": -8e-05,
+   "wall_proxy_s": -0.35759,
+   "out_tok": -46.84677,
+   "tool_calls": -0.01613,
+   "tool_deliv_tok": -1.25806,
+   "cc_tok": 121.54839,
+   "turns": -0.01613,
+   "in_tok": 93.51613,
+   "cr_tok": -1419.29839
+  },
+  "P6_testing_debug": {
+   "cost": 0.00013,
+   "wall_proxy_s": -0.91659,
+   "out_tok": -14.7,
+   "tool_calls": -0.05714,
+   "tool_deliv_tok": -49.68571,
+   "cc_tok": 168.72857,
+   "turns": -0.05714,
+   "in_tok": 0.47143,
+   "cr_tok": -1828.77143
+  },
+  "P7_verification": {
+   "cost": 0.00012,
+   "wall_proxy_s": -0.40069,
+   "out_tok": 14.33333,
+   "tool_calls": 0.04762,
+   "tool_deliv_tok": -12.29524,
+   "cc_tok": -94.62857,
+   "turns": 0.04762,
+   "in_tok": -0.92381,
+   "cr_tok": 1546.21905
+  },
+  "_meta": {
+   "first_edit_turn": -0.60484,
+   "reentry_P2_after_edit": -0.25806
+  },
+  "P4_planning": {
+   "cost": 0.00338,
+   "wall_proxy_s": 1.44283,
+   "out_tok": 305.0,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": -1113.0,
+   "turns": 0.66667,
+   "in_tok": 3.66667,
+   "cr_tok": 16500.66667
+  }
+ },
+ "v076|bulk_retrieval": {
+  "P1_orientation": {
+   "cost": 0.0007,
+   "wall_proxy_s": 0.21037,
+   "out_tok": -21.3,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 375.43077,
+   "turns": 0.03077,
+   "in_tok": 6.14615,
+   "cr_tok": 673.87692
+  },
+  "P2_retrieval": {
+   "wall_proxy_s": 0.0425,
+   "repeat_calls": 0.61905,
+   "repeat_tok": 399.88095,
+   "turns": -0.15504,
+   "tool_deliv_tok": -403.86047,
+   "tool_calls": -0.15504,
+   "in_tok": -80.89922,
+   "cr_tok": -1113.27907,
+   "out_tok": -131.67442,
+   "cc_tok": -1208.82946,
+   "cost": -0.00343
+  },
+  "P3_diagnosis": {
+   "cost": 0.0008,
+   "wall_proxy_s": 0.70187,
+   "out_tok": 55.83495,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 614.90291,
+   "turns": 0.33981,
+   "in_tok": 8.71845,
+   "cr_tok": 9157.0
+  },
+  "P8_final_response": {
+   "cost": -0.00046,
+   "wall_proxy_s": 0.13475,
+   "out_tok": -11.28571,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": -428.39098,
+   "turns": 0.0,
+   "in_tok": -0.18045,
+   "cr_tok": 48.63158
+  },
+  "ambiguous_or_mixed": {
+   "cost": 0.00263,
+   "wall_proxy_s": 0.77322,
+   "out_tok": 103.625,
+   "tool_calls": 0.275,
+   "tool_deliv_tok": -81.475,
+   "cc_tok": 879.45,
+   "turns": 0.275,
+   "in_tok": 237.575,
+   "cr_tok": 3172.9
+  },
+  "P5_implementation": {
+   "cost": 0.00689,
+   "wall_proxy_s": 0.89622,
+   "out_tok": -1.7,
+   "tool_calls": 0.2,
+   "tool_deliv_tok": 21.5,
+   "cc_tok": 1940.8,
+   "turns": 0.2,
+   "in_tok": 288.9,
+   "cr_tok": 4575.4
+  },
+  "P6_testing_debug": {
+   "cost": -0.00086,
+   "wall_proxy_s": -0.09152,
+   "out_tok": -109.66667,
+   "tool_calls": -0.33333,
+   "tool_deliv_tok": -74.66667,
+   "cc_tok": -1982.0,
+   "turns": -0.33333,
+   "in_tok": -12.16667,
+   "cr_tok": -6035.16667
+  },
+  "P7_verification": {
+   "cost": 0.00031,
+   "wall_proxy_s": 0.25733,
+   "out_tok": 2.5,
+   "tool_calls": 0.0,
+   "tool_deliv_tok": -10.0,
+   "cc_tok": -46.5,
+   "turns": 0.0,
+   "in_tok": -0.16667,
+   "cr_tok": 237.33333
+  },
+  "_meta": {
+   "first_edit_turn": 1.4,
+   "reentry_P2_after_edit": 0.3
+  }
+ },
+ "v076|read_only_mix": {
+  "P1_orientation": {
+   "cost": 0.00019,
+   "wall_proxy_s": 0.14479,
+   "out_tok": 1.77239,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 137.27985,
+   "turns": 0.01493,
+   "in_tok": 15.20149,
+   "cr_tok": 289.94216
+  },
+  "P2_retrieval": {
+   "wall_proxy_s": -0.02422,
+   "repeat_calls": 0.25683,
+   "repeat_tok": 149.08743,
+   "turns": -0.06752,
+   "tool_deliv_tok": 101.95803,
+   "tool_calls": -0.06752,
+   "in_tok": -24.06752,
+   "cr_tok": -222.00912,
+   "out_tok": -12.54015,
+   "cc_tok": 291.99088,
+   "cost": -0.00127
+  },
+  "P3_diagnosis": {
+   "cost": -0.00096,
+   "wall_proxy_s": -0.12389,
+   "out_tok": 5.30031,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 521.48916,
+   "turns": -0.11455,
+   "in_tok": -30.35294,
+   "cr_tok": -1722.57585
+  },
+  "P8_final_response": {
+   "cost": -3e-05,
+   "wall_proxy_s": 0.13859,
+   "out_tok": 1.75844,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 76.93961,
+   "turns": 0.0071,
+   "in_tok": 0.00178,
+   "cr_tok": 335.32327
+  },
+  "ambiguous_or_mixed": {
+   "cost": 0.0001,
+   "wall_proxy_s": -0.01938,
+   "out_tok": -11.93976,
+   "tool_calls": 0.01205,
+   "tool_deliv_tok": 72.89157,
+   "cc_tok": 190.27711,
+   "turns": 0.01205,
+   "in_tok": 5.44578,
+   "cr_tok": -852.13253
+  },
+  "P5_implementation": {
+   "cost": -0.0007,
+   "wall_proxy_s": -0.46757,
+   "out_tok": -50.80702,
+   "tool_calls": -0.03509,
+   "tool_deliv_tok": -3.25439,
+   "cc_tok": -38.03509,
+   "turns": -0.03509,
+   "in_tok": 76.37719,
+   "cr_tok": -1945.14912
+  },
+  "P6_testing_debug": {
+   "cost": 0.00022,
+   "wall_proxy_s": -0.99394,
+   "out_tok": -5.79688,
+   "tool_calls": -0.03125,
+   "tool_deliv_tok": -47.34375,
+   "cc_tok": 370.35938,
+   "turns": -0.03125,
+   "in_tok": 1.65625,
+   "cr_tok": -1434.42188
+  },
+  "P7_verification": {
+   "cost": 0.00011,
+   "wall_proxy_s": -0.44057,
+   "out_tok": 15.05051,
+   "tool_calls": 0.05051,
+   "tool_deliv_tok": -12.43434,
+   "cc_tok": -97.54545,
+   "turns": 0.05051,
+   "in_tok": -0.9697,
+   "cr_tok": 1625.54545
+  },
+  "_meta": {
+   "first_edit_turn": -0.7807,
+   "reentry_P2_after_edit": -0.30702
+  },
+  "P4_planning": {
+   "cost": 0.00338,
+   "wall_proxy_s": 1.44283,
+   "out_tok": 305.0,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": -1113.0,
+   "turns": 0.66667,
+   "in_tok": 3.66667,
+   "cr_tok": 16500.66667
+  }
+ },
+ "9gate|ALL": {
+  "P1_orientation": {
+   "cost": 0.00076,
+   "wall_proxy_s": 0.22136,
+   "out_tok": 8.59238,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 390.98387,
+   "turns": 0.04252,
+   "in_tok": 13.39883,
+   "cr_tok": 958.01466
+  },
+  "P2_retrieval": {
+   "cost": -0.00107,
+   "wall_proxy_s": 0.50773,
+   "out_tok": 63.32698,
+   "tool_calls": 0.22727,
+   "tool_deliv_tok": 3.66276,
+   "cc_tok": 483.45601,
+   "turns": 0.22727,
+   "in_tok": -54.82258,
+   "cr_tok": 7984.0044,
+   "repeat_calls": 0.85776,
+   "repeat_tok": 310.0431
+  },
+  "P3_diagnosis": {
+   "cost": 0.00264,
+   "wall_proxy_s": 1.17511,
+   "out_tok": 142.82028,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 593.69585,
+   "turns": 0.46774,
+   "in_tok": 3.03917,
+   "cr_tok": 15450.37788
+  },
+  "P8_final_response": {
+   "cost": -0.00016,
+   "wall_proxy_s": 0.16496,
+   "out_tok": 2.01565,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": -52.70413,
+   "turns": 0.00996,
+   "in_tok": -0.06401,
+   "cr_tok": 659.66003
+  },
+  "P5_implementation": {
+   "cost": 0.0043,
+   "wall_proxy_s": 0.18473,
+   "out_tok": 413.24031,
+   "tool_calls": 0.27132,
+   "tool_deliv_tok": 94.58915,
+   "cc_tok": 3612.53488,
+   "turns": 0.27132,
+   "in_tok": 184.11628,
+   "cr_tok": 7861.97674
+  },
+  "P6_testing_debug": {
+   "cost": 0.00598,
+   "wall_proxy_s": 0.38175,
+   "out_tok": 115.23944,
+   "tool_calls": 0.56338,
+   "tool_deliv_tok": 12.04225,
+   "cc_tok": 674.97183,
+   "turns": 0.56338,
+   "in_tok": 12.26761,
+   "cr_tok": 15417.85915
+  },
+  "P7_verification": {
+   "cost": 0.00195,
+   "wall_proxy_s": -0.11369,
+   "out_tok": 61.17925,
+   "tool_calls": 0.19811,
+   "tool_deliv_tok": -10.35849,
+   "cc_tok": 339.95283,
+   "turns": 0.19811,
+   "in_tok": -1.9717,
+   "cr_tok": 7856.26415
+  },
+  "_meta": {
+   "first_edit_turn": 1.04651,
+   "reentry_P2_after_edit": 0.34884
+  },
+  "ambiguous_or_mixed": {
+   "cost": 0.0037,
+   "wall_proxy_s": 0.9242,
+   "out_tok": 36.39716,
+   "tool_calls": 0.31206,
+   "tool_deliv_tok": -0.46809,
+   "cc_tok": 470.50355,
+   "turns": 0.31206,
+   "in_tok": 92.95745,
+   "cr_tok": 6992.88652
+  },
+  "P4_planning": {
+   "cost": -0.00016,
+   "wall_proxy_s": 0.75237,
+   "out_tok": 63.0,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": -1444.66667,
+   "turns": 0.66667,
+   "in_tok": 5.0,
+   "cr_tok": 20388.66667
+  }
+ },
+ "9gate|bulk_retrieval": {
+  "P1_orientation": {
+   "cost": 0.00105,
+   "wall_proxy_s": 0.27964,
+   "out_tok": 9.30534,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 504.77863,
+   "turns": 0.0458,
+   "in_tok": 6.47328,
+   "cr_tok": 1289.89313
+  },
+  "P2_retrieval": {
+   "wall_proxy_s": 0.63684,
+   "repeat_calls": 0.11628,
+   "repeat_tok": 78.88372,
+   "turns": -0.0625,
+   "tool_deliv_tok": -412.1875,
+   "tool_calls": -0.0625,
+   "in_tok": -86.40625,
+   "cr_tok": 1600.01562,
+   "out_tok": -37.49219,
+   "cc_tok": -710.23438,
+   "cost": -0.0034
+  },
+  "P3_diagnosis": {
+   "cost": 0.0025,
+   "wall_proxy_s": 1.26071,
+   "out_tok": 81.76471,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 36.66667,
+   "turns": 0.19608,
+   "in_tok": 59.96078,
+   "cr_tok": 8198.30392
+  },
+  "P8_final_response": {
+   "cost": -0.00039,
+   "wall_proxy_s": 0.26013,
+   "out_tok": -4.74436,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": -299.3609,
+   "turns": 0.0,
+   "in_tok": -0.21053,
+   "cr_tok": 162.03759
+  },
+  "ambiguous_or_mixed": {
+   "cost": 0.00592,
+   "wall_proxy_s": 1.805,
+   "out_tok": 140.59524,
+   "tool_calls": 0.59524,
+   "tool_deliv_tok": -122.80952,
+   "cc_tok": 483.71429,
+   "turns": 0.59524,
+   "in_tok": 226.64286,
+   "cr_tok": 12340.92857
+  },
+  "P4_planning": {
+   "cost": 0.00178,
+   "wall_proxy_s": 1.58756,
+   "out_tok": 188.0,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 267.0,
+   "turns": 1.0,
+   "in_tok": 3.0,
+   "cr_tok": 28519.0
+  },
+  "P5_implementation": {
+   "cost": 0.00423,
+   "wall_proxy_s": 0.99191,
+   "out_tok": 40.3,
+   "tool_calls": 0.4,
+   "tool_deliv_tok": 640.4,
+   "cc_tok": 1294.2,
+   "turns": 0.4,
+   "in_tok": 289.9,
+   "cr_tok": 10324.4
+  },
+  "_meta": {
+   "first_edit_turn": 4.2,
+   "reentry_P2_after_edit": 1.5
+  },
+  "P6_testing_debug": {
+   "cost": 0.0015,
+   "wall_proxy_s": 0.63654,
+   "out_tok": 88.16667,
+   "tool_calls": 0.16667,
+   "tool_deliv_tok": -9.83333,
+   "cc_tok": 727.33333,
+   "turns": 0.16667,
+   "in_tok": -8.66667,
+   "cr_tok": 4836.16667
+  },
+  "P7_verification": {
+   "cost": 9e-05,
+   "wall_proxy_s": 0.20777,
+   "out_tok": -0.16667,
+   "tool_calls": 0.0,
+   "tool_deliv_tok": -3.33333,
+   "cc_tok": -81.16667,
+   "turns": 0.0,
+   "in_tok": -0.33333,
+   "cr_tok": 657.66667
+  }
+ },
+ "9gate|read_only_mix": {
+  "P1_orientation": {
+   "cost": 0.00069,
+   "wall_proxy_s": 0.2075,
+   "out_tok": 8.42287,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 363.92922,
+   "turns": 0.04174,
+   "in_tok": 15.04537,
+   "cr_tok": 879.11071
+  },
+  "P2_retrieval": {
+   "cost": -0.00053,
+   "wall_proxy_s": 0.4779,
+   "out_tok": 86.62094,
+   "tool_calls": 0.29422,
+   "tool_deliv_tok": 99.74368,
+   "cc_tok": 759.25451,
+   "turns": 0.29422,
+   "in_tok": -47.52527,
+   "cr_tok": 9459.00542,
+   "repeat_calls": 1.02646,
+   "repeat_tok": 362.63492
+  },
+  "P3_diagnosis": {
+   "cost": 0.00269,
+   "wall_proxy_s": 1.14881,
+   "out_tok": 161.57831,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 764.83133,
+   "turns": 0.5512,
+   "in_tok": -14.4488,
+   "cr_tok": 17678.4247
+  },
+  "P8_final_response": {
+   "cost": -0.00011,
+   "wall_proxy_s": 0.14276,
+   "out_tok": 3.59298,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 4.84912,
+   "turns": 0.01228,
+   "in_tok": -0.02982,
+   "cr_tok": 775.77193
+  },
+  "P5_implementation": {
+   "cost": 0.00431,
+   "wall_proxy_s": 0.1169,
+   "out_tok": 444.57983,
+   "tool_calls": 0.2605,
+   "tool_deliv_tok": 48.72269,
+   "cc_tok": 3807.35294,
+   "turns": 0.2605,
+   "in_tok": 175.22689,
+   "cr_tok": 7655.05042
+  },
+  "P6_testing_debug": {
+   "cost": 0.00639,
+   "wall_proxy_s": 0.35823,
+   "out_tok": 117.73846,
+   "tool_calls": 0.6,
+   "tool_deliv_tok": 14.06154,
+   "cc_tok": 670.13846,
+   "turns": 0.6,
+   "in_tok": 14.2,
+   "cr_tok": 16394.63077
+  },
+  "P7_verification": {
+   "cost": 0.00206,
+   "wall_proxy_s": -0.13298,
+   "out_tok": 64.86,
+   "tool_calls": 0.21,
+   "tool_deliv_tok": -10.78,
+   "cc_tok": 365.22,
+   "turns": 0.21,
+   "in_tok": -2.07,
+   "cr_tok": 8288.18
+  },
+  "_meta": {
+   "first_edit_turn": 0.78151,
+   "reentry_P2_after_edit": 0.2521
+  },
+  "ambiguous_or_mixed": {
+   "cost": 0.00275,
+   "wall_proxy_s": 0.55052,
+   "out_tok": -7.80808,
+   "tool_calls": 0.19192,
+   "tool_deliv_tok": 51.43434,
+   "cc_tok": 464.89899,
+   "turns": 0.19192,
+   "in_tok": 36.24242,
+   "cr_tok": 4724.0202
+  },
+  "P4_planning": {
+   "cost": -0.00113,
+   "wall_proxy_s": 0.33478,
+   "out_tok": 0.5,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": -2300.5,
+   "turns": 0.5,
+   "in_tok": 6.0,
+   "cr_tok": 16323.5
+  }
+ },
+ "headroom|ALL": {
+  "P1_orientation": {
+   "cost": 0.00623,
+   "wall_proxy_s": 0.03347,
+   "out_tok": -29.18834,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 3494.22123,
+   "turns": 0.01046,
+   "in_tok": -5.86547,
+   "cr_tok": 8371.32138
+  },
+  "P2_retrieval": {
+   "wall_proxy_s": 0.67326,
+   "repeat_calls": 1.15323,
+   "repeat_tok": 551.75403,
+   "turns": 0.53079,
+   "tool_deliv_tok": 298.43842,
+   "tool_calls": 0.53079,
+   "in_tok": -29.44135,
+   "cr_tok": 43011.0,
+   "out_tok": 85.45161,
+   "cc_tok": 4688.12463,
+   "cost": 0.00991
+  },
+  "P3_diagnosis": {
+   "cost": 0.00973,
+   "wall_proxy_s": 2.17078,
+   "out_tok": 154.61451,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 7055.62812,
+   "turns": 1.5034,
+   "in_tok": 19.58957,
+   "cr_tok": 74934.322
+  },
+  "P8_final_response": {
+   "cost": 0.00196,
+   "wall_proxy_s": 0.01239,
+   "out_tok": 5.76705,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 276.57102,
+   "turns": 0.00284,
+   "in_tok": 0.42756,
+   "cr_tok": 14286.69886
+  },
+  "P5_implementation": {
+   "cost": 0.00028,
+   "wall_proxy_s": -0.87653,
+   "out_tok": 61.39167,
+   "tool_calls": -0.20833,
+   "tool_deliv_tok": -15.53333,
+   "cc_tok": -31.36667,
+   "turns": -0.20833,
+   "in_tok": 44.33333,
+   "cr_tok": 14981.075
+  },
+  "P6_testing_debug": {
+   "cost": 0.00695,
+   "wall_proxy_s": -0.92078,
+   "out_tok": -3.45833,
+   "tool_calls": -0.04167,
+   "tool_deliv_tok": -4.19444,
+   "cc_tok": 3585.29167,
+   "turns": -0.04167,
+   "in_tok": -14.36111,
+   "cr_tok": 9134.65278
+  },
+  "P7_verification": {
+   "cost": 0.00192,
+   "wall_proxy_s": -0.5044,
+   "out_tok": 8.30476,
+   "tool_calls": 0.00952,
+   "tool_deliv_tok": 2.8381,
+   "cc_tok": 483.2,
+   "turns": 0.00952,
+   "in_tok": -2.21905,
+   "cr_tok": 15068.25714
+  },
+  "_meta": {
+   "first_edit_turn": -0.3,
+   "reentry_P2_after_edit": -0.76667
+  },
+  "ambiguous_or_mixed": {
+   "cost": 0.00828,
+   "wall_proxy_s": 0.98366,
+   "out_tok": 154.27568,
+   "tool_calls": 0.69189,
+   "tool_deliv_tok": 1061.21081,
+   "cc_tok": 4979.14054,
+   "turns": 0.69189,
+   "in_tok": 53.03784,
+   "cr_tok": 30226.75676
+  },
+  "P4_planning": {
+   "cost": -0.0018,
+   "wall_proxy_s": -0.06338,
+   "out_tok": 0.0,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": -2321.5,
+   "turns": 0.0,
+   "in_tok": 3.0,
+   "cr_tok": -3714.0
+  }
+ },
+ "headroom|bulk_retrieval": {
+  "P1_orientation": {
+   "cost": 0.00723,
+   "wall_proxy_s": 0.21052,
+   "out_tok": -49.10853,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 3985.03101,
+   "turns": 0.03101,
+   "in_tok": -21.0155,
+   "cr_tok": 9144.51938
+  },
+  "P2_retrieval": {
+   "wall_proxy_s": 0.84658,
+   "repeat_calls": 0.67347,
+   "repeat_tok": 385.44898,
+   "turns": 0.32031,
+   "tool_deliv_tok": -2.47656,
+   "tool_calls": 0.32031,
+   "in_tok": -38.25,
+   "cr_tok": 44689.64844,
+   "out_tok": -118.5625,
+   "cc_tok": 4391.41406,
+   "cost": 0.01063
+  },
+  "P3_diagnosis": {
+   "cost": 0.00853,
+   "wall_proxy_s": 1.75824,
+   "out_tok": 72.9899,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 5221.58586,
+   "turns": 1.0202,
+   "in_tok": 0.34343,
+   "cr_tok": 62887.20202
+  },
+  "P8_final_response": {
+   "cost": 0.00189,
+   "wall_proxy_s": 0.07616,
+   "out_tok": -0.36842,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 243.22556,
+   "turns": -0.00752,
+   "in_tok": 0.26316,
+   "cr_tok": 13574.26316
+  },
+  "ambiguous_or_mixed": {
+   "cost": 0.00741,
+   "wall_proxy_s": 0.38414,
+   "out_tok": 95.06122,
+   "tool_calls": 0.2449,
+   "tool_deliv_tok": 450.7551,
+   "cc_tok": 3815.91837,
+   "turns": 0.2449,
+   "in_tok": 33.91837,
+   "cr_tok": 14498.20408
+  },
+  "P5_implementation": {
+   "cost": 0.00526,
+   "wall_proxy_s": 0.60936,
+   "out_tok": 114.28571,
+   "tool_calls": 0.14286,
+   "tool_deliv_tok": 7.85714,
+   "cc_tok": 862.42857,
+   "turns": 0.14286,
+   "in_tok": 4.57143,
+   "cr_tok": 22751.28571
+  },
+  "_meta": {
+   "first_edit_turn": 0.28571,
+   "reentry_P2_after_edit": 0.28571
+  },
+  "P6_testing_debug": {
+   "cost": 0.00265,
+   "wall_proxy_s": 0.15107,
+   "out_tok": 28.5,
+   "tool_calls": 0.0,
+   "tool_deliv_tok": 0.0,
+   "cc_tok": 1746.5,
+   "turns": 0.0,
+   "in_tok": -8.83333,
+   "cr_tok": 19235.5
+  },
+  "P7_verification": {
+   "cost": 0.00169,
+   "wall_proxy_s": 0.1452,
+   "out_tok": 0.83333,
+   "tool_calls": 0.0,
+   "tool_deliv_tok": 0.0,
+   "cc_tok": 22.83333,
+   "turns": 0.0,
+   "in_tok": 0.16667,
+   "cr_tok": 14662.33333
+  }
+ },
+ "headroom|read_only_mix": {
+  "P1_orientation": {
+   "cost": 0.00599,
+   "wall_proxy_s": -0.00883,
+   "out_tok": -24.42963,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 3376.97222,
+   "turns": 0.00556,
+   "in_tok": -2.2463,
+   "cr_tok": 8186.61296
+  },
+  "P2_retrieval": {
+   "wall_proxy_s": 0.63322,
+   "repeat_calls": 1.27136,
+   "repeat_tok": 592.70352,
+   "turns": 0.57942,
+   "tool_deliv_tok": 367.9639,
+   "tool_calls": 0.57942,
+   "in_tok": -27.40614,
+   "cr_tok": 42623.15343,
+   "out_tok": 132.58845,
+   "cc_tok": 4756.6787,
+   "cost": 0.00974
+  },
+  "P3_diagnosis": {
+   "cost": 0.01008,
+   "wall_proxy_s": 2.2902,
+   "out_tok": 178.24269,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 7586.53509,
+   "turns": 1.64327,
+   "in_tok": 25.16082,
+   "cr_tok": 78421.6462
+  },
+  "P8_final_response": {
+   "cost": 0.00197,
+   "wall_proxy_s": -0.00247,
+   "out_tok": 7.19615,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 284.338,
+   "turns": 0.00525,
+   "in_tok": 0.46585,
+   "cr_tok": 14452.64273
+  },
+  "P5_implementation": {
+   "cost": -3e-05,
+   "wall_proxy_s": -0.96857,
+   "out_tok": 58.11504,
+   "tool_calls": -0.23009,
+   "tool_deliv_tok": -16.9823,
+   "cc_tok": -86.73451,
+   "turns": -0.23009,
+   "in_tok": 46.79646,
+   "cr_tok": 14499.73451
+  },
+  "P6_testing_debug": {
+   "cost": 0.00734,
+   "wall_proxy_s": -1.01822,
+   "out_tok": -6.36364,
+   "tool_calls": -0.04545,
+   "tool_deliv_tok": -4.57576,
+   "cc_tok": 3752.45455,
+   "turns": -0.04545,
+   "in_tok": -14.86364,
+   "cr_tok": 8216.39394
+  },
+  "P7_verification": {
+   "cost": 0.00194,
+   "wall_proxy_s": -0.54377,
+   "out_tok": 8.75758,
+   "tool_calls": 0.0101,
+   "tool_deliv_tok": 3.0101,
+   "cc_tok": 511.10101,
+   "turns": 0.0101,
+   "in_tok": -2.36364,
+   "cr_tok": 15092.85859
+  },
+  "_meta": {
+   "first_edit_turn": -0.33628,
+   "reentry_P2_after_edit": -0.83186
+  },
+  "ambiguous_or_mixed": {
+   "cost": 0.00859,
+   "wall_proxy_s": 1.19967,
+   "out_tok": 175.61029,
+   "tool_calls": 0.85294,
+   "tool_deliv_tok": 1281.15441,
+   "cc_tok": 5398.24265,
+   "turns": 0.85294,
+   "in_tok": 59.92647,
+   "cr_tok": 35893.66176
+  },
+  "P4_planning": {
+   "cost": -0.0018,
+   "wall_proxy_s": -0.06338,
+   "out_tok": 0.0,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": -2321.5,
+   "turns": 0.0,
+   "in_tok": 3.0,
+   "cr_tok": -3714.0
+  }
+ },
+ "v076|pipe_corrupted": {
+  "P1_orientation": {
+   "cost": -0.004,
+   "wall_proxy_s": -0.00208,
+   "out_tok": -27.83333,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": -1395.5,
+   "turns": -0.16667,
+   "in_tok": -0.33333,
+   "cr_tok": -3850.16667
+  },
+  "P2_retrieval": {
+   "cost": 0.00281,
+   "wall_proxy_s": 0.72583,
+   "out_tok": -21.5,
+   "tool_calls": 0.0,
+   "tool_deliv_tok": 0.0,
+   "cc_tok": 119.0,
+   "turns": 0.0,
+   "in_tok": 0.0,
+   "cr_tok": 33.33333
+  },
+  "P8_final_response": {
+   "cost": 0.00071,
+   "wall_proxy_s": 0.56792,
+   "out_tok": 0.0,
+   "tool_calls": 0,
+   "tool_deliv_tok": 0,
+   "cc_tok": 29.5,
+   "turns": 0.0,
+   "in_tok": 8.33333,
+   "cr_tok": 52.66667
+  }
+ }
+}

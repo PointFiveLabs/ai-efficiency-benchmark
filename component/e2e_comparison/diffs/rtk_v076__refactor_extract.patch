@@ -1,0 +1,23 @@
+diff --git a/orders.py b/orders.py
+index 8ddc6d6..4afbcc6 100644
+--- a/orders.py
++++ b/orders.py
+@@ -1,13 +1,13 @@
+-def create_order(order):
++def _validate(order):
+     if not order.get('id'):
+         raise ValueError('missing id')
+     if order.get('qty', 0) <= 0:
+         raise ValueError('bad qty')
++
++def create_order(order):
++    _validate(order)
+     return {'status': 'created', **order}
+ 
+ def update_order(order):
+-    if not order.get('id'):
+-        raise ValueError('missing id')
+-    if order.get('qty', 0) <= 0:
+-        raise ValueError('bad qty')
++    _validate(order)
+     return {'status': 'updated', **order}
